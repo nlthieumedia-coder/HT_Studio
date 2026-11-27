@@ -1,167 +1,137 @@
 # HT Vids Studio
 
-**HT Vids Studio** là ứng dụng desktop dành cho Windows, giúp quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Ứng dụng hỗ trợ tạo từng video hoặc xử lý hàng loạt theo chiến dịch, tự phân phối công việc, tải video và lưu kết quả về máy.
+**HT Vids Studio** là ứng dụng Windows hỗ trợ quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Ứng dụng có thể tạo từng video hoặc xử lý hàng loạt theo chiến dịch, tự phân phối công việc, tải video và lưu kết quả về máy.
 
 > HT Vids Studio là sản phẩm độc lập của HT Studio, không phải sản phẩm chính thức và không được Google tài trợ hoặc xác nhận.
 
-## Tải phiên bản mới nhất
+## Tải và cài đặt
 
-Phiên bản hiện tại: **5.0.9** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **6.0.5** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 5.0.9](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-5.0.9-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 6.0.5](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.5-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-5.0.9-Windows-x64.exe`
-- SHA-256: `E11D8775D0EDF73B9CD867AB883A3BFF9A55A93A2372C97B508B4EBD92CE255E`
+- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.5-Windows-x64.exe`
+- SHA-256: `5E37FCA8B3CD071E58334F591F95A5B47C6D406D84DD892D4EE20B757602FE41`
 
-Nếu liên kết chưa tải ngay, hãy chờ Git LFS đồng bộ trong ít phút rồi thử lại. Tài liệu của bản phát hành nằm tại [tag v5.0.9](https://github.com/nlthieumedia-coder/HT_Studio/tree/v5.0.9/HT_VidsGG).
+Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
-## Ứng dụng làm được gì?
-
-- Quản lý nhiều tài khoản Google bằng các hồ sơ trình duyệt độc lập.
-- Kiểm tra gói Google AI và hạn mức tạo video của từng tài khoản.
-- Tạo video dọc `9:16` hoặc ngang `16:9`, độ phân giải tùy theo tài khoản.
-- Hỗ trợ thời lượng từ **5 đến 20 giây** và ảnh tham chiếu.
-- Tạo nhiều video theo danh sách, mỗi dòng có prompt và cấu hình riêng.
-- Gom công việc thành chiến dịch, tự lưu prompt, ảnh và video đầu ra.
-- Tự phân phối task theo hàng đợi FIFO cho các tài khoản đang sẵn sàng.
-- Cho phép chạy, dừng, hủy hoặc chạy lại riêng từng task.
-- Theo dõi tiến độ, lỗi và kết quả trong ứng dụng.
-- Tự tải MP4, lưu vào kho video và thư mục chiến dịch.
-- Kiểm tra phiên bản mới và hỗ trợ cập nhật ngay trong ứng dụng.
-
-## Cài đặt
-
-1. Tải bộ cài từ liên kết ở trên.
-2. Chạy file `HT-Vids-Studio-Setup-5.0.9-Windows-x64.exe`.
-3. Chọn thư mục cài đặt và hoàn tất trình cài đặt.
-4. Mở **HT Vids Studio** từ Desktop hoặc menu Start.
-5. Kích hoạt bản quyền, sau đó thêm tài khoản Google để bắt đầu.
-
-### Cảnh báo Windows SmartScreen
-
-Bản phát hành hiện chưa được ký Code Signing nên Windows có thể hiển thị cảnh báo SmartScreen. Chỉ tiếp tục khi bộ cài được tải từ repository chính thức này:
-
-1. Chọn **More info**.
-2. Kiểm tra đúng tên file bộ cài.
-3. Chọn **Run anyway**.
-
-Bạn có thể kiểm tra mã SHA-256 bằng PowerShell:
+Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-5.0.9-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-6.0.5-Windows-x64.exe -Algorithm SHA256
 ```
 
-## Kích hoạt bản quyền
+## Chức năng chính
 
-Mỗi key bản quyền chỉ dùng cho **một máy tính** và được liên kết với mã phần cứng của máy đó.
-
-1. Mở ứng dụng để xem **Mã phần cứng máy tính (HWID)**.
-2. Bấm **Sao chép mã** và gửi HWID cho HT Studio.
-3. Nhận key bản quyền tương ứng từ HT Studio.
-4. Dán key vào ô **Mã key bản quyền** và bấm kích hoạt.
-
-Khi thay máy, cài lại Windows làm thay đổi HWID hoặc cần cấp lại key, hãy gửi HWID mới cho HT Studio. Không chia sẻ key công khai vì key không có tác dụng trên máy khác.
-
-Ứng dụng cần Internet để xác minh bản quyền. Nếu xuất hiện thông báo không thể kết nối máy chủ, hãy kiểm tra mạng, ngày giờ Windows, tường lửa hoặc VPN rồi thử lại.
+- Quản lý nhiều tài khoản Google bằng các hồ sơ trình duyệt độc lập.
+- Kiểm tra gói Google AI và khả năng tạo video của từng tài khoản.
+- Tạo video dọc `9:16` hoặc ngang `16:9`, độ phân giải 720p hoặc 1080p.
+- Hỗ trợ thời lượng từ **5 đến 30 giây** với tối đa hai lượt Extend.
+- Gửi tối đa ba ảnh tham chiếu cho từng video.
+- Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
+- Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
+- Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
+- Dùng Gemini hoặc OpenAI để phân tích ảnh và viết caption, hashtag.
+- Tự kiểm tra, tải và cài đặt phiên bản mới từ GitHub ngay trong ứng dụng.
 
 ## Bắt đầu sử dụng
 
-### 1. Thêm tài khoản Google
+### 1. Kích hoạt bản quyền
+
+1. Mở ứng dụng để xem **Mã phần cứng máy tính (HWID)**.
+2. Sao chép HWID và gửi cho HT Studio để nhận key tương ứng.
+3. Dán key vào ô **Mã key bản quyền**.
+4. Bấm **Kích hoạt và vào ứng dụng**.
+
+Mỗi key chỉ dùng cho một máy. Không chia sẻ key công khai và không dùng key trên máy có HWID khác.
+
+### 2. Thêm tài khoản Google
 
 1. Mở tab **Tài khoản**.
-2. Thêm tài khoản mới và mở Chrome từ ứng dụng.
-3. Hoàn tất đăng nhập và xác minh hai bước nếu có.
-4. Đóng cửa sổ Chrome để ứng dụng lưu trạng thái đăng nhập.
-5. Dùng **Kiểm tra gói** và **Kiểm tra lượt** để đọc khả năng của tài khoản.
+2. Thêm tài khoản hoặc nhập danh sách tài khoản.
+3. Mở trình duyệt của đúng tài khoản từ ứng dụng.
+4. Hoàn tất đăng nhập và xác minh hai bước nếu có.
+5. Đóng cửa sổ trình duyệt để ứng dụng lưu phiên đăng nhập.
+6. Dùng **Kiểm tra gói** và **Kiểm tra lượt** trước khi tạo video.
 
-Mỗi tài khoản sử dụng một profile riêng. Không sao chép profile hoặc tệp thông tin đăng nhập giữa các máy.
+Mỗi tài khoản có một profile riêng. Không sao chép profile, cookie hoặc dữ liệu đăng nhập giữa các máy.
 
-### 2. Tạo một video
+### 3. Tạo một video
 
 1. Mở tab **Tạo video**.
-2. Nhập prompt và prompt Extend nếu video dài hơn 15 giây.
-3. Chọn tỷ lệ, độ phân giải và thời lượng.
-4. Thêm tối đa 3 ảnh tham chiếu nếu cần.
-5. Chọn tài khoản phù hợp và bắt đầu tạo.
-6. Theo dõi tiến độ trong **Hàng đợi** hoặc **Kho video**.
+2. Nhập prompt chính và prompt Extend nếu video dài hơn 15 giây.
+3. Chọn tỷ lệ, độ phân giải và thời lượng từ 5–30 giây.
+4. Thêm tối đa ba ảnh tham chiếu nếu cần.
+5. Chọn tài khoản hoặc để ứng dụng tự phân phối.
+6. Bấm **Tạo video & tải xuống**.
+7. Theo dõi tiến độ trong **Hàng đợi** và xem kết quả tại **Kho video**.
 
-### 3. Tạo video hàng loạt
+### 4. Tạo video hàng loạt
 
 1. Mở tab **Tạo video hàng loạt**.
 2. Tạo hoặc mở một chiến dịch.
-3. Thêm các dòng video; mỗi dòng tương ứng với một video.
-4. Nhập prompt, ảnh, tỷ lệ, độ phân giải và thời lượng cho từng dòng.
-5. Chọn **Tạo video** để chạy ngay hoặc **Thêm vào hàng đợi**.
-6. Dùng các nút **Chạy**, **Dừng**, **Hủy** hoặc **Chạy lại** cho từng dòng khi cần.
+3. Thêm từng dòng video với prompt, ảnh và cấu hình riêng.
+4. Áp dụng cài đặt mặc định cho nhiều dòng nếu cần.
+5. Bấm **Tạo video** để chạy ngay hoặc **Thêm vào hàng đợi**.
+6. Có thể dừng, hủy hoặc chạy lại riêng từng task.
 
-Ứng dụng tự chọn tài khoản phù hợp dựa trên gói, hạn mức, tỷ lệ, độ phân giải và thời lượng của task. Mỗi tài khoản chỉ xử lý một task tại một thời điểm.
+### 5. Viết caption bằng AI
 
-## Nơi lưu video
+1. Mở phần cài đặt caption trong ứng dụng.
+2. Chọn Gemini hoặc OpenAI và nhập API key cá nhân.
+3. Chọn model khả dụng.
+4. Tại video hoặc dòng chiến dịch, bấm tạo caption.
+5. Kiểm tra, chỉnh sửa caption và hashtag trước khi sử dụng.
 
-- Thư mục mặc định: `Downloads\HT Vids Studio`.
-- Với chiến dịch, mỗi chiến dịch có thư mục riêng chứa cấu hình, ảnh và video.
-- Video hoàn thành cũng xuất hiện trong **Kho video** của ứng dụng.
+API key được lưu bằng cơ chế bảo vệ của Windows trên máy đang sử dụng. Xem thêm [hướng dẫn dùng Gemini viết caption](GEMINI_CAPTION_GUIDE.md).
 
-Bạn có thể đổi thư mục đầu ra trong phần cấu hình. Hãy bảo đảm thư mục còn dung lượng và ứng dụng có quyền ghi.
+## Cập nhật ứng dụng
+
+Ứng dụng kiểm tra file `update-info.json` trên GitHub khi khởi động và định kỳ trong quá trình sử dụng. Khi có phiên bản mới, ứng dụng sẽ:
+
+1. Hiển thị phiên bản và nội dung thay đổi.
+2. Tải bộ cài từ kho GitHub trong nền, không mở trình duyệt.
+3. Kiểm tra SHA-256 của file vừa tải.
+4. Thông báo khi bộ cài đã sẵn sàng.
+5. Đóng phiên bản cũ và cài đặt phiên bản mới sau khi người dùng xác nhận.
+
+Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên để kiểm tra thủ công.
+
+## Nơi lưu dữ liệu
+
+- Video mặc định: `Downloads\HT Vids Studio`.
+- Mỗi chiến dịch có thư mục riêng chứa cấu hình, ảnh tham chiếu và video đầu ra.
+- Profile đăng nhập, cấu hình và trạng thái ứng dụng được lưu cục bộ trên máy.
+- Bộ cài không chứa tài khoản, mật khẩu, cookie, ảnh hoặc video của máy phát triển.
 
 ## Yêu cầu hệ thống
 
-- Windows 10 hoặc Windows 11, kiến trúc x64.
+- Windows 10 hoặc Windows 11 x64.
 - Google Chrome hoặc Microsoft Edge.
 - Kết nối Internet ổn định.
 - Tài khoản Google có quyền sử dụng Google Vids và tính năng AI tương ứng.
-- Dung lượng trống đủ cho video đầu ra và dữ liệu tạm.
+- Dung lượng trống đủ cho dữ liệu tạm và video đầu ra.
 
 ## Xử lý sự cố nhanh
 
 | Hiện tượng | Cách xử lý |
 | --- | --- |
-| Không kích hoạt được key | Kiểm tra Internet, đúng HWID và đúng key được cấp cho máy. |
-| Không thể kết nối máy chủ bản quyền | Tắt VPN/proxy tạm thời, kiểm tra tường lửa và ngày giờ Windows rồi thử lại. |
-| Tài khoản yêu cầu đăng nhập | Mở Chrome từ đúng tài khoản trong ứng dụng, đăng nhập xong rồi đóng Chrome. |
-| Kiểm tra gói hoặc hạn mức bị timeout | Kiểm tra mạng và thử lại; giao diện Google đôi khi tải chậm hoặc thay đổi. |
-| Task không chạy | Kiểm tra tài khoản đang bật, còn hạn mức và hỗ trợ cấu hình của task. |
-| Task lỗi hoặc đã hủy | Mở chi tiết lỗi, chỉnh cấu hình rồi dùng **Chạy lại**. |
-| Không tìm thấy video | Kiểm tra **Kho video**, thư mục chiến dịch và thư mục đầu ra đã chọn. |
-| Không ghi được file | Chọn thư mục khác, kiểm tra dung lượng và quyền của Windows/antivirus. |
+| Không kích hoạt được key | Kiểm tra Internet, HWID và key được cấp cho đúng máy. |
+| Tài khoản yêu cầu đăng nhập | Mở trình duyệt từ đúng tài khoản trong ứng dụng, đăng nhập rồi đóng cửa sổ. |
+| Kiểm tra gói hoặc lượt bị timeout | Kiểm tra mạng, mở lại profile và thử lại sau khi Google Vids tải xong. |
+| Task không chạy | Kiểm tra tài khoản đang bật, còn lượt và hỗ trợ đúng cấu hình video. |
+| Không nhập prompt hoặc ảnh | Mở chi tiết lỗi, kiểm tra profile đăng nhập rồi chạy lại task. |
+| Không tìm thấy video | Kiểm tra Kho video, thư mục chiến dịch và thư mục đầu ra. |
+| Không tải được cập nhật | Kiểm tra máy có truy cập được `raw.githubusercontent.com` và `media.githubusercontent.com`. |
 
-Ứng dụng có mục **Kiểm tra hệ thống** để kiểm tra trình duyệt, FFmpeg, quyền ghi, dung lượng và kết nối mạng. Khi cần hỗ trợ, dùng **Xuất chẩn đoán** hoặc **Phiếu hỗ trợ** trong ứng dụng.
+## Hướng dẫn chi tiết và hỗ trợ
 
-## Dữ liệu và quyền riêng tư
-
-- Profile đăng nhập và trạng thái ứng dụng được lưu cục bộ trên máy người dùng.
-- Thông tin nhạy cảm được bảo vệ bằng cơ chế bảo mật của Windows.
-- Bộ cài không chứa tài khoản, mật khẩu, cookie, ảnh hoặc video của máy phát triển.
-- File chẩn đoán tự loại bỏ mật khẩu, cookie, token, prompt, ảnh tham chiếu và video.
-- Phiếu hỗ trợ chỉ được gửi khi người dùng chủ động thực hiện.
-- Người dùng chịu trách nhiệm về tài khoản Google, nội dung tạo ra và việc tuân thủ điều khoản của Google.
-
-## Cập nhật ứng dụng
-
-Ứng dụng tự kiểm tra phiên bản mới khi khởi động, khi cửa sổ được mở lại và định kỳ trong quá trình sử dụng. Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên.
-
-Khi có bản mới, ứng dụng hiển thị nội dung thay đổi, tải bộ cài trong nền, kiểm tra dung lượng và SHA-256 trước khi cài đặt. Các phiên bản quá cũ có thể bị yêu cầu cập nhật trước khi tiếp tục sử dụng.
-
-## Điểm mới trong phiên bản 5.0.9
-
-- Tab Tài khoản có cửa sổ **Hẹn giờ** gọn hơn và tiếp tục kiểm tra hạn mức theo từng profile Google độc lập.
-- Tab Tạo video tự đọc thời lượng trong prompt, đồng bộ cấu hình task và hỗ trợ Create/Extend cho tổng thời lượng 5–20 giây.
-- Bấm chạy sẽ dùng ngay các tài khoản đã xác minh và phù hợp, không mở thêm một lượt kiểm tra tài khoản trước khi tạo video.
-- Chuẩn hóa luồng `vids.new → Canvas → AI Video → ảnh → prompt → thời lượng/độ phân giải → Generate → tải MP4`.
-- Giữ kiểm tra chính xác tỷ lệ, độ phân giải, thời lượng đầu ra và lưu riêng `video.mp4`/`caption.txt` cho từng task.
-- Sửa tương thích schema Gemini để chức năng tự tạo caption không còn bị từ chối bởi trường JSON Schema không được hỗ trợ.
-- Dọn cầu nối giao diện cũ và bổ sung kiểm thử hồi quy cho luồng tạo video, kiểm tra tài khoản và prompt thời lượng.
-
-Xem tài liệu đúng bản phát hành tại [v5.0.9](https://github.com/nlthieumedia-coder/HT_Studio/tree/v5.0.9/HT_VidsGG). Các bản cũ được lưu trong [`dist/old`](dist/old).
-
-## Hướng dẫn và hỗ trợ
-
-- [Hướng dẫn sử dụng chi tiết](HUONG_DAN_SU_DUNG.md)
+- [Hướng dẫn sử dụng đầy đủ](HUONG_DAN_SU_DUNG.md)
+- [Hướng dẫn dùng Gemini viết caption](GEMINI_CAPTION_GUIDE.md)
 - Kênh Zalo và Telegram hỗ trợ được hiển thị trực tiếp trong ứng dụng.
-- Khi báo lỗi, nên gửi kèm mô tả thao tác, ảnh chụp và file chẩn đoán do ứng dụng tạo.
+
+Khi báo lỗi, nên gửi mô tả thao tác, ảnh chụp và file chẩn đoán do ứng dụng tạo. Không gửi mật khẩu, cookie hoặc API key.
 
 ## Giấy phép
 
 Đây là phần mềm thương mại, bảo lưu mọi quyền. Không được sao chép, bán lại, dịch ngược hoặc phân phối lại khi chưa có sự cho phép bằng văn bản của HT Studio.
-
-Ứng dụng đóng gói `GeminiWatermarkTool-Video`, một thành phần bên thứ ba được tài liệu phát hành xác định theo giấy phép MIT. Thông báo bản quyền và thông tin kiểm tra thành phần được lưu cùng bộ cài.

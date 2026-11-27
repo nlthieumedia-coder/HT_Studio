@@ -1,15 +1,14 @@
 {
-  "latestVersion": "5.0.9",
-  "minimumSupportedVersion": "5.0.9",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-5.0.9-Windows-x64.exe",
+  "latestVersion": "6.0.5",
+  "minimumSupportedVersion": "6.0.4",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.5-Windows-x64.exe",
   "releaseNotes": [
-    "Dùng ngay các tài khoản đã kiểm tra và phù hợp khi chạy task, không kiểm tra Google Vids thêm một lần trước khi tạo.",
-    "Tự đọc thời lượng trong prompt và cấu hình Create/Extend theo tổng thời lượng 5–20 giây.",
-    "Chuẩn hóa luồng vids.new, Canvas, AI Video, tải ảnh, nhập prompt, cấu hình thời lượng/độ phân giải và tải MP4.",
-    "Chuyển cấu hình hẹn giờ kiểm tra tài khoản vào cửa sổ popup gọn hơn.",
-    "Sửa tương thích schema Gemini cho chức năng tự tạo caption.",
-    "Dọn mã giao diện cũ và bổ sung kiểm thử hồi quy cho tab Tài khoản và tab Tạo video."
+    "Khôi phục kiểm tra và tải bản cập nhật trực tiếp từ GitHub.",
+    "Loại bỏ giao diện HT Vids Admin và nguồn cập nhật Cloudflare R2.",
+    "Tải bộ cài trong nền, xác minh SHA-256 và cài đặt ngay trong ứng dụng.",
+    "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
+    "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
   ],
-  "publishedAt": "2026-11-19",
-  "sha256": "E11D8775D0EDF73B9CD867AB883A3BFF9A55A93A2372C97B508B4EBD92CE255E"
+  "publishedAt": "2026-11-27",
+  "sha256": "5E37FCA8B3CD071E58334F591F95A5B47C6D406D84DD892D4EE20B757602FE41"
 }

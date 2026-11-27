@@ -24,7 +24,7 @@ Tài liệu này được tích hợp trực tiếp vào nút **Hướng dẫn**
 
 ## 1. BẮT ĐẦU NHANH (4 BƯỚC TẠO VIDEO ĐẦU TIÊN)
 
-Chỉ mất chưa đầy 2 phút để thiết lập và nhận video hoàn chỉnh dài 20 giây:
+Thiết lập video hoàn chỉnh dài đến 30 giây với tối đa hai lượt Extend:
 
 - **Bước 1: Chuẩn bị tài khoản Google AI**
   - Vào tab **Tài khoản** trên thanh menu bên trái.
@@ -34,13 +34,13 @@ Chỉ mất chưa đầy 2 phút để thiết lập và nhận video hoàn ch�
   - Chuyển sang tab **Tạo video**.
   - Kéo thả hoặc chọn tối đa 3 ảnh nhân vật/sản phẩm (JPG/PNG). Hệ thống sẽ tự gán nhãn: `@Image1`, `@Image2`, `@Image3`.
 - **Bước 3: Soạn kịch bản & Cấu hình video**
-  - Chọn nhanh 5s, 10s, 15s, 20s hoặc nhập một số nguyên **tùy chỉnh từ 5 đến 20 giây**. Ứng dụng cấu hình đúng số giây này trên Google Vids.
+  - Chọn nhanh 5s, 10s, 15s, 20s, 30s hoặc nhập một số nguyên **tùy chỉnh từ 5 đến 30 giây**. Ứng dụng cấu hình đúng số giây này trên Google Vids.
   - Với video **5–15 giây**, chỉ cần nhập kịch bản vào ô Prompt ban đầu. Ứng dụng tự kéo thanh thời lượng của Google Vids đến đúng số giây đã chọn và tạo một video duy nhất.
-  - Với video **16–20 giây**, nhập thêm kịch bản nối cảnh vào ô Prompt Extend.
+  - Với video **16–25 giây**, nhập kịch bản nối cảnh vào Prompt Extend 1. Với video **26–30 giây**, nhập thêm phần kết vào Prompt Extend 2.
   - Chọn tỉ lệ khung hình: **9:16 (Dọc TikTok/Reels/Shorts)** hoặc **16:9 (Ngang YouTube)**.
   - Chọn độ phân giải (720p hoặc 1080p) và tích chọn **Tự động xóa watermark Veo**.
 - **Bước 4: Bắt đầu tạo video**
-  - Bấm nút **Tạo video 20 giây & tải xuống** để hệ thống dùng ngay các tài khoản đã kiểm tra và còn phù hợp.
+  - Bấm nút **Tạo video & tải xuống** để hệ thống dùng ngay các tài khoản đã kiểm tra và còn phù hợp.
   - Hoặc bấm **Thêm vào hàng đợi** để hệ thống chạy ngầm liên tục nhiều video.
 
 ---
@@ -101,14 +101,15 @@ Khi tải ảnh lên khung Ảnh tham chiếu:
 
 ## 4. KỸ THUẬT NỐI CẢNH EXTEND MỞ RỘNG 20 GIÂY
 
-Google Vids hiện hỗ trợ tạo trực tiếp tối đa 15 giây. Video 5–15 giây chỉ dùng một lượt Create và không cần Prompt Extend. Để tạo video 20 giây liền mạch:
+Google Vids hiện hỗ trợ tạo trực tiếp tối đa 15 giây. Video 5–15 giây chỉ dùng một lượt Create. Video dài hơn được nối bằng một hoặc hai lượt Extend:
 1. **Ô Prompt 0s - 10s:** Mô tả bối cảnh và hành động mở đầu.
-2. **Ô Prompt Extend 10s - 20s:** Mô tả hành động tiếp diễn từ tư thế hoặc góc máy kết thúc của đoạn 10s trước.
+2. **Prompt Extend 1:** Mô tả hành động tiếp diễn từ tư thế hoặc góc máy kết thúc của clip đầu.
+3. **Prompt Extend 2 (26–30s):** Mô tả phần kết, tiếp tục từ đúng kết quả của Extend 1.
 3. Hệ thống sẽ tự động:
    - Tạo đoạn 10 giây đầu tiên.
    - Bấm **Extend**, đưa prompt nối tiếp vào và render đoạn 2.
    - Chèn vào timeline và kích hoạt lệnh **Expand video to fill the scene**.
-   - Xuất file video hoàn chỉnh 20 giây đồng nhất tỉ lệ và âm thanh.
+   - Xuất file video hoàn chỉnh đến 30 giây đồng nhất tỉ lệ và âm thanh.
 
 ---
 
@@ -119,7 +120,7 @@ Tab **Tạo video hàng loạt** dùng để chuẩn bị nhiều video trên c�
 1. Bấm **Tạo mới**, nhập tên chiến dịch và chọn thư mục gốc. Ứng dụng tạo một thư mục riêng cho chiến dịch, bên trong có cấu hình chiến dịch, ảnh tham chiếu và video đầu ra.
 2. Bấm **Thêm video** để tạo dòng mới. Mỗi dòng tương ứng với một video và có prompt, ảnh tham chiếu, tỷ lệ khung hình, độ phân giải, thời lượng cùng trạng thái riêng. Có thể chọn tối đa 3 ảnh JPG, PNG hoặc WEBP, mỗi ảnh không quá 10 MB. Khi thêm ảnh, ô này hiển thị **Đang thêm ảnh…** rồi cập nhật thumbnail mà không tải lại toàn bộ bảng.
 3. Có thể dán một prompt dài gồm nhiều đoạn hoặc nhiều dòng trực tiếp vào ô prompt. Toàn bộ nội dung vẫn nằm trong dòng hiện tại và không tự sinh task mới.
-4. Dùng phần **Cài đặt mặc định** để áp dụng nhanh tỷ lệ, độ phân giải, thời lượng, tùy chọn xóa watermark và thư mục xuất cho các video được chọn. Mục thời lượng có lựa chọn **Tùy chỉnh** để nhập số nguyên từ 5 đến 20 giây; từng dòng cũng có thể đặt một thời lượng tùy chỉnh riêng.
+4. Dùng phần **Cài đặt mặc định** để áp dụng nhanh tỷ lệ, độ phân giải, thời lượng, tùy chọn xóa watermark và thư mục xuất cho các video được chọn. Mục thời lượng có lựa chọn **Tùy chỉnh** để nhập số nguyên từ 5 đến 30 giây; từng dòng cũng có thể đặt một thời lượng tùy chỉnh riêng.
 5. Bấm **Thêm vào hàng đợi** để lưu các video sẵn sàng vào hàng chờ, hoặc bấm **Tạo video** để chạy ngay.
 6. Khi bắt đầu chạy, ứng dụng không chuyển sang tab **Hàng đợi**. Nút tạo đổi thành nút **Dừng** màu đỏ để thể hiện trạng thái đang xử lý.
 7. Bấm **Dừng** nếu muốn hủy toàn bộ task đang chờ và đang chạy. Các tiến trình trình duyệt liên quan sẽ được đóng và chiến dịch được mở khóa để chỉnh sửa tiếp.
@@ -226,7 +227,7 @@ Bạn hãy bấm **Hỗ trợ → Gửi phiếu hỗ trợ**, nhập mô tả, t
 5. Mã phiếu xuất hiện ở cột **Phiếu của máy này**. Bấm **Làm mới** để kiểm tra ngay.
 6. Ứng dụng cũng tự kiểm tra mỗi 2 phút và khi bạn quay lại cửa sổ. Khi admin đổi trạng thái hoặc phản hồi, popup sẽ xuất hiện trên đúng máy đã gửi.
 
-Nhật ký gửi đi không chứa mật khẩu, cookie, khóa 2FA, token, prompt, ảnh tham chiếu hoặc video. Ảnh và nhật ký được lưu trong Google Drive của admin; Google Sheet chỉ lưu thông tin phiếu và đường dẫn nội bộ.
+Nhật ký gửi đi không chứa mật khẩu, cookie, khóa 2FA, token, prompt, ảnh tham chiếu hoặc video. Chỉ gửi phiếu hỗ trợ khi người dùng chủ động xác nhận trong ứng dụng.
 
 ---
 
