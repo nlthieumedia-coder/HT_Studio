@@ -154,7 +154,7 @@ Mỗi chiến dịch nên dùng một tên dễ nhận biết. Không tự ý di
 ## 7. TỰ ĐỘNG XÓA WATERMARK AI
 
 - Khi tích chọn **Tự động xóa watermark Veo**, ngay sau khi tải video từ Google Vids về máy:
-- AlphaJudge ML xác định cường độ logo theo video, sau đó reverse alpha khôi phục điểm ảnh nền và AI cleanup làm sạch phần logo còn dư. Cấu hình được cân bằng ở mức 120% để tránh tạo mảng màu do xử lý quá mạnh.
+- Engine Gemini Watermark Remover nhận diện và tái tạo vùng logo theo từng khung hình, giúp hạn chế nhòe và không cần cắt xén video.
 - Nếu mẫu logo chưa được nhận diện, ứng dụng tự chuyển sang FFmpeg delogo để giữ tương thích với video Google Vids cũ.
 - Tệp chỉ được thay thế sau khi ứng dụng xác nhận đầu ra giữ nguyên kích thước và thời lượng; âm thanh gốc được bảo toàn.
 

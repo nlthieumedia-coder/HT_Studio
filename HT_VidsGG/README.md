@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **6.0.7** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **6.0.8** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 6.0.7](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 6.0.8](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe`
-- SHA-256: `955076031456EA3994750D51AB8A2F295BA19862F53ED051CD800FF2251EE354`
+- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe`
+- SHA-256: `D6ADE85B68D097CF0FCF34D799CEDC3AD7C1C9E373F04F58AF86D2BC46B9A7B3`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -27,6 +27,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe -Algorithm SHA256
 - Kiểm tra gói Google AI và khả năng tạo video của từng tài khoản.
 - Tạo video dọc `9:16` hoặc ngang `16:9`, độ phân giải 720p hoặc 1080p.
 - Hỗ trợ thời lượng từ **5 đến 30 giây** với tối đa hai lượt Extend.
+- Xóa watermark Gemini theo từng frame bằng engine Reverse Alpha/ONNX cục bộ; tự dùng FFmpeg dự phòng khi không nhận diện được logo.
 - Gửi tối đa ba ảnh tham chiếu cho từng video.
 - Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.

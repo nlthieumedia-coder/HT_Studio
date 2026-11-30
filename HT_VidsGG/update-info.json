@@ -1,15 +1,15 @@
 {
-  "latestVersion": "6.0.7",
+  "latestVersion": "6.0.8",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe",
   "releaseNotes": [
-    "Gửi phiếu hỗ trợ trực tiếp tới Telegram của Admin, không lưu phiếu trong Google Sheets.",
-    "Hỗ trợ gửi tiêu đề, nội dung, tối đa 3 ảnh và nhật ký hoạt động đã làm sạch.",
-    "Lưu lịch sử gửi Telegram cục bộ trên từng máy.",
+    "Thay bộ xóa logo cũ bằng Gemini Watermark Remover 1.0.47 xử lý theo từng frame.",
+    "Hỗ trợ video dài 5–30 giây, watermark động và tiến độ xử lý theo frame.",
+    "Giữ nguyên audio, kiểm tra đủ frame/thời lượng và tự dùng FFmpeg dự phòng khi cần.",
     "Tiếp tục kiểm tra, tải và cài đặt phiên bản mới trực tiếp từ GitHub trong ứng dụng.",
     "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
     "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
   ],
   "publishedAt": "2026-11-30",
-  "sha256": "955076031456EA3994750D51AB8A2F295BA19862F53ED051CD800FF2251EE354"
+  "sha256": "D6ADE85B68D097CF0FCF34D799CEDC3AD7C1C9E373F04F58AF86D2BC46B9A7B3"
 }
