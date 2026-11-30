@@ -32,6 +32,7 @@ package-output/
 # Local license administration and production endpoint
 DANH_SACH_KEY_BAN_QUYEN.md
 license-config*.json
+telegram-support-config.json
 license-server/
 
 # Browser profiles, credentials and generated media

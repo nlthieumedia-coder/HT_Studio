@@ -1,14 +1,15 @@
 {
-  "latestVersion": "6.0.6",
+  "latestVersion": "6.0.7",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.6-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe",
   "releaseNotes": [
-    "Chuyển hệ thống cấp và xác minh key bản quyền về Google Sheets như các phiên bản trước.",
-    "Không cần cài đặt hoặc sử dụng ứng dụng HT Vids Admin.",
+    "Gửi phiếu hỗ trợ trực tiếp tới Telegram của Admin, không lưu phiếu trong Google Sheets.",
+    "Hỗ trợ gửi tiêu đề, nội dung, tối đa 3 ảnh và nhật ký hoạt động đã làm sạch.",
+    "Lưu lịch sử gửi Telegram cục bộ trên từng máy.",
     "Tiếp tục kiểm tra, tải và cài đặt phiên bản mới trực tiếp từ GitHub trong ứng dụng.",
     "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
     "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
   ],
-  "publishedAt": "2026-11-27",
-  "sha256": "7B342CE90C1E301CC8BDAE3B781092D18765D3845C70837ECDC2A8A622CD8F76"
+  "publishedAt": "2026-11-30",
+  "sha256": "955076031456EA3994750D51AB8A2F295BA19862F53ED051CD800FF2251EE354"
 }

@@ -17,7 +17,7 @@ Tài liệu này được tích hợp trực tiếp vào nút **Hướng dẫn**
 8. [Kho Video & Quản Lý File Đầu Ra](#8-kho-video--quản-lý-file-đầu-ra)
 9. [Nút Chuông Thông Báo & Xử Lý Nhanh Task Lỗi](#9-nút-chuông-thông-báo--xử-lý-nhanh-task-lỗi)
 10. [Câu Hỏi Thường Gặp & Xử Lý Sự Cố (FAQ)](#10-câu-hỏi-thường-gặp--xử-lý-sự-cố-faq)
-11. [Gửi Và Theo Dõi Phiếu Hỗ Trợ](#11-gửi-và-theo-dõi-phiếu-hỗ-trợ)
+11. [Gửi Phiếu Hỗ Trợ Qua Telegram](#11-gửi-phiếu-hỗ-trợ-qua-telegram)
 12. [Kênh Kết Nối & Hỗ Trợ Kỹ Thuật Trực Tiếp](#12-kênh-kết-nối--hỗ-trợ-kỹ-thuật-trực-tiếp)
 
 ---
@@ -214,18 +214,18 @@ Nút **Donate** trên thanh tiêu đề mở popup chứa mã QR và thông tin 
 Thư mục xuất mặc định trên mỗi máy là `Downloads\HT Vids Studio`. Ứng dụng sẽ kiểm tra quyền ghi trước khi nhận task.
 
 ### ❓ Làm sao để gửi lỗi cho tác giả xử lý nhanh nhất?
-Bạn hãy bấm **Hỗ trợ → Gửi phiếu hỗ trợ**, nhập mô tả, thêm ảnh hoặc bấm **Chụp cửa sổ ứng dụng**. Có thể bật tùy chọn gửi nhật ký chẩn đoán đã làm sạch. Phiếu và phản hồi của admin được đồng bộ qua Google Sheets; ứng dụng sẽ hiện popup khi trạng thái thay đổi.
+Bạn hãy bấm **Hỗ trợ → Gửi phiếu cho Admin**, nhập tiêu đề và nội dung, thêm ảnh hoặc bấm **Chụp cửa sổ ứng dụng**. Có thể bật tùy chọn gửi nhật ký hoạt động đã làm sạch. Nội dung, hình ảnh và tệp nhật ký được gửi trực tiếp tới Telegram của Admin, không lưu trong Google Sheets.
 
 ---
 
-## 11. GỬI VÀ THEO DÕI PHIẾU HỖ TRỢ
+## 11. GỬI PHIẾU HỖ TRỢ QUA TELEGRAM
 
-1. Bấm **Hỗ trợ** ở cuối sidebar rồi chọn **Gửi phiếu hỗ trợ**.
+1. Bấm **Hỗ trợ** ở cuối sidebar rồi chọn **Gửi phiếu cho Admin**.
 2. Chọn loại lỗi và mức độ, nhập tiêu đề cùng mô tả chi tiết.
 3. Thêm tối đa 3 ảnh PNG/JPG/WEBP hoặc bấm **Chụp cửa sổ ứng dụng**.
 4. Kiểm tra tùy chọn nhật ký chẩn đoán rồi bấm **Gửi cho admin**.
-5. Mã phiếu xuất hiện ở cột **Phiếu của máy này**. Bấm **Làm mới** để kiểm tra ngay.
-6. Ứng dụng cũng tự kiểm tra mỗi 2 phút và khi bạn quay lại cửa sổ. Khi admin đổi trạng thái hoặc phản hồi, popup sẽ xuất hiện trên đúng máy đã gửi.
+5. Ứng dụng gửi tin nhắn, hình ảnh và tệp nhật ký trực tiếp qua Telegram Bot API.
+6. Danh sách bên phải là lịch sử gửi được lưu cục bộ trên máy; Admin tiếp nhận và xử lý phiếu trong Telegram.
 
 Nhật ký gửi đi không chứa mật khẩu, cookie, khóa 2FA, token, prompt, ảnh tham chiếu hoặc video. Chỉ gửi phiếu hỗ trợ khi người dùng chủ động xác nhận trong ứng dụng.
 

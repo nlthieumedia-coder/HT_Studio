@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **6.0.6** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **6.0.7** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 6.0.6](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.6-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 6.0.7](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.6-Windows-x64.exe`
-- SHA-256: `7B342CE90C1E301CC8BDAE3B781092D18765D3845C70837ECDC2A8A622CD8F76`
+- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe`
+- SHA-256: `955076031456EA3994750D51AB8A2F295BA19862F53ED051CD800FF2251EE354`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-6.0.6-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-6.0.7-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -131,6 +131,7 @@ Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên đ
 - [Hướng dẫn sử dụng đầy đủ](HUONG_DAN_SU_DUNG.md)
 - [Hướng dẫn dùng Gemini viết caption](GEMINI_CAPTION_GUIDE.md)
 - Kênh Zalo và Telegram hỗ trợ được hiển thị trực tiếp trong ứng dụng.
+- Phiếu hỗ trợ có thể gửi thẳng tới Telegram của Admin, kèm ảnh và nhật ký đã làm sạch. Xem [hướng dẫn cấu hình Telegram](TELEGRAM_SUPPORT_SETUP.md).
 
 Khi báo lỗi, nên gửi mô tả thao tác, ảnh chụp và file chẩn đoán do ứng dụng tạo. Không gửi mật khẩu, cookie hoặc API key.
 
