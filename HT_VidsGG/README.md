@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **6.0.8** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **6.0.9** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 6.0.8](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 6.0.9](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe`
-- SHA-256: `D6ADE85B68D097CF0FCF34D799CEDC3AD7C1C9E373F04F58AF86D2BC46B9A7B3`
+- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe`
+- SHA-256: `A3A575CC915D884CFFACC34D3F0FDB1590CBE2F3C59F62DA43502820DB5E98F7`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -32,6 +32,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-6.0.8-Windows-x64.exe -Algorithm SHA256
 - Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
 - Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
+- Xóa toàn bộ task trong hàng đợi bằng một thao tác; task đang chạy được dừng an toàn và video đã hoàn thành vẫn được giữ.
 - Dùng Gemini hoặc OpenAI để phân tích ảnh và viết caption, hashtag.
 - Tự kiểm tra, tải và cài đặt phiên bản mới từ GitHub ngay trong ứng dụng.
 
