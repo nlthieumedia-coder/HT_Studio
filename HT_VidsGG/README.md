@@ -6,24 +6,25 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **6.0.9** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **7.0.0** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 6.0.9](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.0.0](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.0-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe`
-- SHA-256: `A3A575CC915D884CFFACC34D3F0FDB1590CBE2F3C59F62DA43502820DB5E98F7`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.0.0-Windows-x64.exe`
+- SHA-256: `423CF163F367A87C757810A2EEC1A123EA6720FC6795AF2E0BF0008A12C4D506`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.0.0-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
 
 - Quản lý nhiều tài khoản Google bằng các hồ sơ trình duyệt độc lập.
+- Card tài khoản cố định, có vùng xem chi tiết và cụm thao tác trực quan với loading tại đúng icon đang kiểm tra.
 - Kiểm tra gói Google AI và khả năng tạo video của từng tài khoản.
 - Tạo video dọc `9:16` hoặc ngang `16:9`, độ phân giải 720p hoặc 1080p.
 - Hỗ trợ thời lượng từ **5 đến 30 giây** với tối đa hai lượt Extend.

@@ -1,15 +1,15 @@
 {
-  "latestVersion": "6.0.9",
+  "latestVersion": "7.0.0",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-6.0.9-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.0-Windows-x64.exe",
   "releaseNotes": [
-    "Thêm nút Xóa tất cả tại tab Hàng đợi để dọn toàn bộ task bằng một thao tác.",
-    "Tự dừng an toàn các task đang chạy trước khi xóa và giữ nguyên video đã hoàn thành trong Kho video.",
-    "Đồng bộ trạng thái các task đã xóa với chiến dịch đang mở.",
+    "Thiết kế lại card tài khoản theo bố cục gọn, cố định chiều cao và chỉ mở rộng khi chọn Xem chi tiết.",
+    "Bổ sung nhãn rõ ràng cho từng icon thao tác: kiểm tra gói, kiểm tra lượt, trình duyệt, chỉnh sửa, xóa và bật/tắt.",
+    "Hiển thị vòng loading trực tiếp tại icon đang kiểm tra để theo dõi đúng tiến trình.",
     "Tiếp tục kiểm tra, tải và cài đặt phiên bản mới trực tiếp từ GitHub trong ứng dụng.",
     "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
     "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
   ],
   "publishedAt": "2026-12-01",
-  "sha256": "A3A575CC915D884CFFACC34D3F0FDB1590CBE2F3C59F62DA43502820DB5E98F7"
+  "sha256": "423CF163F367A87C757810A2EEC1A123EA6720FC6795AF2E0BF0008A12C4D506"
 }
