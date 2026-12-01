@@ -1,15 +1,15 @@
 {
-  "latestVersion": "7.0.0",
+  "latestVersion": "7.0.1",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.0-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.1-Windows-x64.exe",
   "releaseNotes": [
-    "Thiết kế lại card tài khoản theo bố cục gọn, cố định chiều cao và chỉ mở rộng khi chọn Xem chi tiết.",
-    "Bổ sung nhãn rõ ràng cho từng icon thao tác: kiểm tra gói, kiểm tra lượt, trình duyệt, chỉnh sửa, xóa và bật/tắt.",
-    "Hiển thị vòng loading trực tiếp tại icon đang kiểm tra để theo dõi đúng tiến trình.",
+    "Ngăn một task bị chạy đồng thời trên nhiều tài khoản bằng khóa thực thi riêng theo taskId.",
+    "Kiểm tra lại trạng thái và tài khoản được giao ngay trước khi tạo lượt chạy để chặn tiến trình trùng.",
+    "Tự giải phóng khóa task sau khi hoàn tất, lỗi hoặc hủy để hàng đợi tiếp tục hoạt động bình thường.",
     "Tiếp tục kiểm tra, tải và cài đặt phiên bản mới trực tiếp từ GitHub trong ứng dụng.",
     "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
     "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
   ],
   "publishedAt": "2026-12-01",
-  "sha256": "423CF163F367A87C757810A2EEC1A123EA6720FC6795AF2E0BF0008A12C4D506"
+  "sha256": "34C1752CDDB2E3C1F78E1E3DCA6B09AA337E69BD5BEE9D7282583EF06125C35F"
 }
