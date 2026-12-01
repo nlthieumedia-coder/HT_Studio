@@ -239,3 +239,110 @@ Khi cần giải đáp thắc mắc, yêu cầu nâng cấp tính năng hoặc h
 - ✈️ **Telegram:** **[@NLTH_MEDIA](https://t.me/NLTH_MEDIA)** (Hỗ trợ 24/7).
 
 *(Chỉ cần bấm nút **Hỗ trợ** ở góc trái dưới cùng ứng dụng để hiển thị mã QR quét bằng điện thoại).*
+
+---
+
+## 13. API
+
+API cho phép Video Factory hoặc hệ thống khác gửi task vào cùng hàng đợi đang dùng trong HT Vids Studio và tải video MP4 hoàn chỉnh về.
+
+### Bật API và tạo token
+
+1. Mở HT Vids Studio, bấm **API điều khiển** ở cuối thanh bên.
+2. Bấm **Tạo token mới**. Sao chép token ngay; token chỉ hiện một lần và được lưu bằng Windows DPAPI.
+3. Chọn cổng (mặc định `8790`).
+4. Chọn **Chỉ 127.0.0.1** nếu dùng Cloudflare Tunnel chạy trên cùng máy, hoặc **Cả mạng LAN** nếu Video Factory kết nối trực tiếp trong LAN.
+5. Bật **Máy chủ API** rồi bấm **Lưu & áp dụng**.
+
+Mọi request phải có `Authorization: Bearer <token>`. Ví dụ dưới đây dùng PowerShell/Linux shell với biến `TOKEN` và địa chỉ mặc định:
+
+```bash
+BASE=http://127.0.0.1:8790/api/v1
+TOKEN='token-vừa-tạo'
+```
+
+Không mở trực tiếp cổng 8790 ra Internet. Khi cần truy cập ngoài LAN, nên dùng Cloudflare Tunnel có chính sách truy cập phù hợp. Máy Windows phải luôn bật và HT Vids Studio phải đang chạy.
+
+### Kiểm tra trạng thái
+
+```bash
+curl -H "Authorization: Bearer $TOKEN" "$BASE/health"
+```
+
+### Danh sách tài khoản
+
+Email (nếu có) được che bớt; API không bao giờ trả mật khẩu, cookie hoặc khóa 2FA.
+
+```bash
+curl -H "Authorization: Bearer $TOKEN" "$BASE/accounts"
+```
+
+### Tạo task
+
+`client_ref` là bắt buộc và duy nhất theo phía gửi. Gửi lại cùng `client_ref` sẽ trả task cũ, không tạo task trùng.
+
+```bash
+curl -X POST -H "Authorization: Bearer $TOKEN" \
+  -F 'prompt=Cảnh mở đầu của video' \
+  -F 'extend_prompt_1=Cảnh nối tiếp' \
+  -F 'duration=20' \
+  -F 'aspect=9:16' \
+  -F 'resolution=720p' \
+  -F 'remove_watermark=true' \
+  -F 'client_ref=factory-001' \
+  -F 'images=@a.jpg' \
+  "$BASE/tasks"
+```
+
+Có thể gửi tối đa 3 ảnh JPG/PNG/WEBP, mỗi ảnh tối đa 10 MB. Thứ tự file `images` tương ứng `@Image1`, `@Image2`, `@Image3`. Thêm `account=acc_...` để khóa vào một tài khoản, hoặc bỏ trống để app tự phân phối. Thêm `callback_url=https://...` nếu muốn nhận webhook.
+
+### Xem một task
+
+```bash
+TASK_ID='t_...'
+curl -H "Authorization: Bearer $TOKEN" "$BASE/tasks/$TASK_ID"
+```
+
+### Lọc danh sách task
+
+```bash
+curl -H "Authorization: Bearer $TOKEN" \
+  "$BASE/tasks?status=done&since=2026-12-01T00:00:00Z&client_ref=factory-001"
+```
+
+Danh sách sắp xếp mới nhất trước và trả tối đa 200 task.
+
+### Tải video
+
+```bash
+curl -H "Authorization: Bearer $TOKEN" -o out.mp4 \
+  "$BASE/tasks/$TASK_ID/video"
+```
+
+Endpoint trả `404` cho tới khi task hoàn tất. Nếu task bật xóa watermark, đây là bản MP4 đã xử lý watermark.
+
+### Hủy task
+
+```bash
+curl -X POST -H "Authorization: Bearer $TOKEN" \
+  "$BASE/tasks/$TASK_ID/cancel"
+```
+
+### Chạy lại task lỗi hoặc đã hủy
+
+```bash
+curl -X POST -H "Authorization: Bearer $TOKEN" \
+  "$BASE/tasks/$TASK_ID/retry"
+```
+
+Task chạy lại được đưa xuống cuối hàng đợi.
+
+### Callback
+
+Khi task có `callback_url` và chuyển sang `done`, `failed` hoặc `canceled`, app POST nội dung giống `GET /tasks/{task_id}`. Header `X-HT-Signature` là HMAC-SHA256 của chính chuỗi JSON body với token làm khóa. App thử tối đa 3 lần; bên gửi vẫn nên hỏi trạng thái định kỳ để dự phòng.
+
+### Lưu trữ và mã lỗi
+
+Video API được lưu tại `Downloads\HT Vids Studio\api\<task_id>\video.mp4` và không bị dọn trước 7 ngày. App nhận tối đa 200 task đang chờ.
+
+Các `error.code` ổn định: `INVALID_INPUT`, `NO_ACCOUNT_AVAILABLE`, `NOT_LOGGED_IN`, `QUOTA_EXCEEDED`, `DURATION_UNSUPPORTED`, `GENERATION_FAILED`, `DOWNLOAD_FAILED`, `WATERMARK_FAILED`, `TIMEOUT`, `CANCELED`, `INTERNAL`.

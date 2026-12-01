@@ -1,15 +1,13 @@
 {
-  "latestVersion": "7.0.1",
+  "latestVersion": "7.1.0",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.1-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe",
   "releaseNotes": [
-    "Ngăn một task bị chạy đồng thời trên nhiều tài khoản bằng khóa thực thi riêng theo taskId.",
-    "Kiểm tra lại trạng thái và tài khoản được giao ngay trước khi tạo lượt chạy để chặn tiến trình trùng.",
-    "Tự giải phóng khóa task sau khi hoàn tất, lỗi hoặc hủy để hàng đợi tiếp tục hoạt động bình thường.",
-    "Tiếp tục kiểm tra, tải và cài đặt phiên bản mới trực tiếp từ GitHub trong ứng dụng.",
-    "Giữ nguyên luồng tạo video đầy đủ: Canvas, prompt, ảnh tham chiếu, độ phân giải, thời lượng và Extend.",
-    "Tiếp tục hỗ trợ Gemini phân tích ảnh và viết caption, hashtag."
+    "Thêm API điều khiển từ xa v1 cho Video Factory, dùng chung hàng đợi và cơ chế phân phối tài khoản hiện có.",
+    "Hỗ trợ task multipart với tối đa 3 ảnh, client_ref chống tạo trùng, callback ký HMAC-SHA256 và tải MP4.",
+    "Token API được lưu bằng Windows DPAPI; có thể chỉ nghe localhost hoặc mạng LAN trên cổng mặc định 8790.",
+    "Task API hiển thị trong Hàng đợi, giữ trạng thái qua restart và lưu video trong thư mục API riêng."
   ],
   "publishedAt": "2026-12-01",
-  "sha256": "34C1752CDDB2E3C1F78E1E3DCA6B09AA337E69BD5BEE9D7282583EF06125C35F"
+  "sha256": "16AB803569FADEF23BDA38D0304CD99CDC0EA5C5836C349995CEEEFE5D53DBC9"
 }
