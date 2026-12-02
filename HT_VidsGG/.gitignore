@@ -10,13 +10,10 @@ package.json
 package-lock.json
 tsconfig.json
 
-# Dist folder: archive old releases and expose only the latest release
+# Dist folder: expose only the latest release
 dist/*
-!dist/old/
 !dist/latest/
-dist/old/*
 dist/latest/*
-!dist/old/*.exe
 !dist/latest/*.exe
 
 data/

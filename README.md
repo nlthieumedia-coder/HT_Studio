@@ -9,7 +9,7 @@
 
 | Sản phẩm | Phiên bản | Tải bộ cài | SHA-256 |
 | --- | ---: | --- | --- |
-| **HT Vids Studio** | 7.1.0 | [Tải `HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe) | `16AB803569FADEF23BDA38D0304CD99CDC0EA5C5836C349995CEEEFE5D53DBC9` |
+| **HT Vids Studio** | 7.0.2 | [Tải `HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe) | `4522C86A6BB529E0D6E0631DBBE52BE45FE255056B3B51C30FAFC5605F10DE0D` |
 | **HT PageNew** | 1.0.3 | [Tải `HT-PageNew-Setup-1.0.3-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_PageNew/release/HT-PageNew-Setup-1.0.3-Windows-x64.exe) | `E8C887E08BDDE1F2C8CBD84F2E097C20BDABEE2B708D89683849B679B24278BB` |
 | **HT Downloader** | 2.0.4 | [Tải `install.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_Downloader/Setup/install.exe) | `8CF382386183B7AD98B0DC478E5D379D6B213060BF02D6542B0331A60DD2278C` |
 
@@ -26,7 +26,7 @@ Các bộ cài hiện dành cho **Windows 10/11 64-bit**. Hãy tải đúng file
 
 ### Cách 2: mở theo đường dẫn trong repository
 
-- HT Vids Studio: `HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe`
+- HT Vids Studio: `HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe`
 - HT PageNew: `HT_PageNew/release/HT-PageNew-Setup-1.0.3-Windows-x64.exe`
 - HT Downloader: `HT_Downloader/Setup/install.exe`
 
@@ -44,11 +44,11 @@ Giá trị `Hash` phải trùng với mã SHA-256 được công bố trong bả
 
 ### HT Vids Studio
 
-Ứng dụng quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Sản phẩm hỗ trợ tạo video đơn lẻ hoặc hàng loạt, prompt, ảnh tham chiếu, nhiều tỷ lệ và độ phân giải, Extend, tải video về máy, cùng công cụ Gemini/OpenAI để phân tích ảnh và viết caption.
+Ứng dụng quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Sản phẩm hỗ trợ tạo video đơn lẻ hoặc hàng loạt, API điều khiển từ xa, prompt, ảnh tham chiếu, nhiều tỷ lệ và độ phân giải, Extend, tải video về máy, cùng công cụ Gemini/OpenAI để phân tích ảnh và viết caption. Chiến dịch mới được lưu theo dạng `Tên chiến dịch_DD_MM`, mỗi task có thư mục đánh số từ 1 đến n.
 
 - Thư mục dự án: [`HT_VidsGG`](./HT_VidsGG/)
 - Hướng dẫn chi tiết: [README HT Vids Studio](./HT_VidsGG/README.md)
-- Cập nhật phiên bản mới trực tiếp từ GitHub trong ứng dụng.
+- Cập nhật phiên bản mới trực tiếp từ GitHub trong ứng dụng; popup có nút **Liên hệ Admin** để nhận bộ cài thủ công khi GitHub gặp sự cố.
 - Key bản quyền được cấp theo HWID và xác minh qua hệ thống Google Sheets của HT Studio.
 
 ### HT PageNew
