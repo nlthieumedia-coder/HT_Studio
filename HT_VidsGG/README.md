@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **7.0.2** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **7.1.0** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 7.0.2](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.0](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe`
-- SHA-256: `4522C86A6BB529E0D6E0631DBBE52BE45FE255056B3B51C30FAFC5605F10DE0D`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe`
+- SHA-256: `16AB803569FADEF23BDA38D0304CD99CDC0EA5C5836C349995CEEEFE5D53DBC9`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -31,14 +31,11 @@ Get-FileHash .\HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe -Algorithm SHA256
 - Xóa watermark Gemini theo từng frame bằng engine Reverse Alpha/ONNX cục bộ; tự dùng FFmpeg dự phòng khi không nhận diện được logo.
 - Gửi tối đa ba ảnh tham chiếu cho từng video.
 - Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
-- Lưu chiến dịch theo dạng `Tên chiến dịch_DD_MM`; mỗi task có thư mục `Tên chiến dịch_DD_MM_số thứ tự` riêng.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
 - Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
 - Xóa toàn bộ task trong hàng đợi bằng một thao tác; task đang chạy được dừng an toàn và video đã hoàn thành vẫn được giữ.
 - Dùng Gemini hoặc OpenAI để phân tích ảnh và viết caption, hashtag.
 - Tự kiểm tra, tải và cài đặt phiên bản mới từ GitHub ngay trong ứng dụng.
-- Có nút **Liên hệ Admin** trong popup cập nhật để nhận bộ cài thủ công khi GitHub gặp sự cố.
-- Cung cấp API điều khiển từ xa `/api/v1` để hệ thống khác gửi task, theo dõi trạng thái và tải MP4 qua token bảo mật.
 
 ## Bắt đầu sử dụng
 
@@ -77,11 +74,11 @@ Mỗi tài khoản có một profile riêng. Không sao chép profile, cookie ho
 ### 4. Tạo video hàng loạt
 
 1. Mở tab **Tạo video hàng loạt**.
-2. Tạo hoặc mở một chiến dịch. Chiến dịch mới được lưu theo dạng `Tên chiến dịch_DD_MM`.
+2. Tạo hoặc mở một chiến dịch.
 3. Thêm từng dòng video với prompt, ảnh và cấu hình riêng.
 4. Áp dụng cài đặt mặc định cho nhiều dòng nếu cần.
 5. Bấm **Tạo video** để chạy ngay hoặc **Thêm vào hàng đợi**.
-6. Có thể dừng, hủy hoặc chạy lại riêng từng task. Mỗi task có thư mục `Tên chiến dịch_DD_MM_số thứ tự`, từ 1 đến n.
+6. Có thể dừng, hủy hoặc chạy lại riêng từng task.
 
 ### 5. Viết caption bằng AI
 
@@ -91,17 +88,7 @@ Mỗi tài khoản có một profile riêng. Không sao chép profile, cookie ho
 4. Tại video hoặc dòng chiến dịch, bấm tạo caption.
 5. Kiểm tra, chỉnh sửa caption và hashtag trước khi sử dụng.
 
-API key được lưu bằng cơ chế bảo vệ của Windows trên máy đang sử dụng.
-
-### 6. API điều khiển từ xa
-
-1. Mở **API điều khiển** ở cuối thanh bên.
-2. Bật API, chọn chỉ nghe `127.0.0.1` hoặc mạng LAN và đặt cổng (mặc định `8790`).
-3. Bấm **Tạo token mới** và lưu token ngay khi ứng dụng hiển thị lần đầu.
-4. Hệ thống gửi lệnh dùng endpoint gốc `http://<máy-Windows>:8790/api/v1` và header `Authorization: Bearer <token>`.
-5. Không mở trực tiếp cổng API ra Internet; dùng mạng riêng hoặc Cloudflare Tunnel có kiểm soát.
-
-Xem ví dụ `curl`, endpoint task, callback và tải MP4 trong [hướng dẫn sử dụng đầy đủ](HUONG_DAN_SU_DUNG.md#13-api).
+API key được lưu bằng cơ chế bảo vệ của Windows trên máy đang sử dụng. Xem thêm [hướng dẫn dùng Gemini viết caption](GEMINI_CAPTION_GUIDE.md).
 
 ## Cập nhật ứng dụng
 
@@ -113,14 +100,12 @@ Xem ví dụ `curl`, endpoint task, callback và tải MP4 trong [hướng dẫn
 4. Thông báo khi bộ cài đã sẵn sàng.
 5. Đóng phiên bản cũ và cài đặt phiên bản mới sau khi người dùng xác nhận.
 
-Nếu GitHub không hoạt động hoặc tải tự động thất bại, bấm **Liên hệ Admin** ngay trên popup cập nhật để mở Telegram `@NLTH_MEDIA` và nhận bộ cài thủ công. Khi GitHub hoạt động bình thường, tiếp tục dùng **Tải & cập nhật ngay** như trước.
-
 Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên để kiểm tra thủ công.
 
 ## Nơi lưu dữ liệu
 
 - Video mặc định: `Downloads\HT Vids Studio`.
-- Mỗi chiến dịch có thư mục `Tên chiến dịch_DD_MM`; từng task nằm trong thư mục con `Tên chiến dịch_DD_MM_số thứ tự` chứa `video.mp4`, `caption.txt` và ảnh tham chiếu.
+- Mỗi chiến dịch có thư mục riêng chứa cấu hình, ảnh tham chiếu và video đầu ra.
 - Profile đăng nhập, cấu hình và trạng thái ứng dụng được lưu cục bộ trên máy.
 - Bộ cài không chứa tài khoản, mật khẩu, cookie, ảnh hoặc video của máy phát triển.
 
@@ -142,13 +127,14 @@ Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên đ
 | Task không chạy | Kiểm tra tài khoản đang bật, còn lượt và hỗ trợ đúng cấu hình video. |
 | Không nhập prompt hoặc ảnh | Mở chi tiết lỗi, kiểm tra profile đăng nhập rồi chạy lại task. |
 | Không tìm thấy video | Kiểm tra Kho video, thư mục chiến dịch và thư mục đầu ra. |
-| Không tải được cập nhật | Thử lại sau khi kiểm tra mạng. Nếu GitHub gặp sự cố, bấm **Liên hệ Admin** trên popup để nhận bộ cài thủ công qua Telegram. |
+| Không tải được cập nhật | Kiểm tra máy có truy cập được `raw.githubusercontent.com` và `media.githubusercontent.com`. |
 
-## Hỗ trợ
+## Hướng dẫn chi tiết và hỗ trợ
 
 - [Hướng dẫn sử dụng đầy đủ](HUONG_DAN_SU_DUNG.md)
+- [Hướng dẫn dùng Gemini viết caption](GEMINI_CAPTION_GUIDE.md)
 - Kênh Zalo và Telegram hỗ trợ được hiển thị trực tiếp trong ứng dụng.
-- Phiếu hỗ trợ có thể gửi thẳng tới Telegram của Admin, kèm ảnh và nhật ký đã làm sạch.
+- Phiếu hỗ trợ có thể gửi thẳng tới Telegram của Admin, kèm ảnh và nhật ký đã làm sạch. Xem [hướng dẫn cấu hình Telegram](TELEGRAM_SUPPORT_SETUP.md).
 
 Khi báo lỗi, nên gửi mô tả thao tác, ảnh chụp và file chẩn đoán do ứng dụng tạo. Không gửi mật khẩu, cookie hoặc API key.
 

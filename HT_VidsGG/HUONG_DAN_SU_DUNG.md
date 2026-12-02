@@ -117,7 +117,7 @@ Google Vids hiện hỗ trợ tạo trực tiếp tối đa 15 giây. Video 5–
 
 Tab **Tạo video hàng loạt** dùng để chuẩn bị nhiều video trên cùng một màn hình theo dạng bảng.
 
-1. Bấm **Tạo mới**, nhập tên chiến dịch và chọn thư mục gốc. Ứng dụng tạo thư mục theo dạng **`Tên chiến dịch_DD_MM`** (ví dụ `Chiến dịch Noel_02_12`). Mỗi task nằm trong một thư mục con riêng theo dạng **`Tên chiến dịch_DD_MM_số thứ tự`**, từ 1 đến n (ví dụ `Chiến dịch Noel_02_12_1`, `Chiến dịch Noel_02_12_2`,...); trong đó có `video.mp4`, `caption.txt` và thư mục ảnh tham chiếu `images`.
+1. Bấm **Tạo mới**, nhập tên chiến dịch và chọn thư mục gốc. Ứng dụng tạo một thư mục riêng cho chiến dịch, bên trong có cấu hình chiến dịch, ảnh tham chiếu và video đầu ra.
 2. Bấm **Thêm video** để tạo dòng mới. Mỗi dòng tương ứng với một video và có prompt, ảnh tham chiếu, tỷ lệ khung hình, độ phân giải, thời lượng cùng trạng thái riêng. Có thể chọn tối đa 3 ảnh JPG, PNG hoặc WEBP, mỗi ảnh không quá 10 MB. Khi thêm ảnh, ô này hiển thị **Đang thêm ảnh…** rồi cập nhật thumbnail mà không tải lại toàn bộ bảng.
 3. Có thể dán một prompt dài gồm nhiều đoạn hoặc nhiều dòng trực tiếp vào ô prompt. Toàn bộ nội dung vẫn nằm trong dòng hiện tại và không tự sinh task mới.
 4. Dùng phần **Cài đặt mặc định** để áp dụng nhanh tỷ lệ, độ phân giải, thời lượng, tùy chọn xóa watermark và thư mục xuất cho các video được chọn. Mục thời lượng có lựa chọn **Tùy chỉnh** để nhập số nguyên từ 5 đến 30 giây; từng dòng cũng có thể đặt một thời lượng tùy chỉnh riêng.
@@ -198,7 +198,7 @@ Bạn có thể bấm **Kiểm tra phiên bản** bên dưới thông tin phiên
 
 Nếu không bấm nút, ứng dụng vẫn tự kiểm tra kho phát hành chính thức khi khởi động, mỗi 5 phút trong tiến trình nền, khi bạn quay lại cửa sổ và khi mạng kết nối lại. Nếu có bản mới, popup tiếng Việt sẽ xuất hiện ngay trong phiên đang chạy mà không cần tải lại hoặc tắt mở phần mềm.
 
-Mọi phiên bản mới đều là cập nhật bắt buộc. Popup cập nhật khóa giao diện, không có nút đóng hoặc **Để sau**. Bấm **Tải & cập nhật ngay** để tải bộ cài từ GitHub trong nền mà không mở trình duyệt. Thanh tiến độ hiển thị phần trăm, dung lượng và tốc độ tải. Sau khi ứng dụng xác minh SHA-256 thành công, bấm **Đóng bản cũ & mở bản mới** để cài đặt im lặng và tự khởi động phiên bản mới. Nếu GitHub gặp sự cố hoặc tải tự động liên tục báo lỗi, bấm **Liên hệ Admin** ngay trên popup để mở Telegram `@NLTH_MEDIA` và nhận bộ cài thủ công.
+Mọi phiên bản mới đều là cập nhật bắt buộc. Popup cập nhật khóa giao diện, không có nút đóng hoặc **Để sau**. Từ phiên bản 3.0.1, bấm **Tải & cập nhật ngay** để tải bộ cài trong nền mà không mở trình duyệt. Thanh tiến độ hiển thị phần trăm, dung lượng và tốc độ tải. Sau khi ứng dụng xác minh SHA-256 thành công, bấm **Đóng bản cũ & mở bản mới** để cài đặt im lặng và tự khởi động phiên bản mới.
 
 ### ❓ Nút Donate dùng để làm gì?
 Nút **Donate** trên thanh tiêu đề mở popup chứa mã QR và thông tin chuyển khoản để bạn có thể tự nguyện ủng hộ quá trình phát triển HT Studio. Ngoài ra, một meme robot cà phê nhỏ sẽ xuất hiện ngẫu nhiên mỗi 10–20 phút trong khoảng trống sidebar; bấm vào meme để xem mã QR và lời cảm ơn, hoặc bấm `×` để đóng. Việc ủng hộ không bắt buộc và không ảnh hưởng đến chức năng hoặc quyền lợi của key bản quyền đã kích hoạt.

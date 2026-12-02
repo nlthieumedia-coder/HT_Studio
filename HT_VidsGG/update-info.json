@@ -1,13 +1,13 @@
 {
-  "latestVersion": "7.0.2",
+  "latestVersion": "7.1.0",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.0.2-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.0-Windows-x64.exe",
   "releaseNotes": [
-    "Thêm nút Liên hệ Admin trong popup cập nhật để nhận bộ cài thủ công nếu GitHub gặp sự cố.",
-    "Chiến dịch mới được lưu theo dạng Tên chiến dịch_DD_MM; mỗi task có thư mục Tên chiến dịch_DD_MM_số thứ tự từ 1 đến n.",
-    "Ổn định bước xóa watermark và lưu trạng thái task trong quá trình xử lý video.",
-    "Tích hợp API điều khiển từ xa v1 cho Video Factory, dùng chung hàng đợi, callback HMAC-SHA256 và tải MP4."
+    "Thêm API điều khiển từ xa v1 cho Video Factory, dùng chung hàng đợi và cơ chế phân phối tài khoản hiện có.",
+    "Hỗ trợ task multipart với tối đa 3 ảnh, client_ref chống tạo trùng, callback ký HMAC-SHA256 và tải MP4.",
+    "Token API được lưu bằng Windows DPAPI; có thể chỉ nghe localhost hoặc mạng LAN trên cổng mặc định 8790.",
+    "Task API hiển thị trong Hàng đợi, giữ trạng thái qua restart và lưu video trong thư mục API riêng."
   ],
-  "publishedAt": "2026-12-02",
-  "sha256": "4522C86A6BB529E0D6E0631DBBE52BE45FE255056B3B51C30FAFC5605F10DE0D"
+  "publishedAt": "2026-12-01",
+  "sha256": "16AB803569FADEF23BDA38D0304CD99CDC0EA5C5836C349995CEEEFE5D53DBC9"
 }
