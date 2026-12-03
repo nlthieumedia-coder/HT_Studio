@@ -1,13 +1,14 @@
 {
-  "latestVersion": "7.1.1",
+  "latestVersion": "7.1.2",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.1-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.2-Windows-x64.exe",
   "releaseNotes": [
-    "Chiến dịch mới được lưu theo dạng Tên chiến dịch_DD_MM.",
-    "Mỗi task có thư mục Tên chiến dịch_DD_MM_số thứ tự, đánh số từ 1 đến n.",
+    "Thư mục tổng chỉ mang tên chiến dịch, không kèm ngày.",
+    "Mỗi task có thư mục con Tên chiến dịch_DD_MM_số thứ tự, đánh số từ 1 đến n.",
+    "Tên video MP4 và file caption TXT trùng với tên thư mục task.",
     "Khắc phục tình trạng trạng thái bị đứng trong lúc xóa logo Gemini và giữ hàng đợi tiếp tục hoạt động.",
     "Thêm nút Liên hệ Admin trong popup cập nhật làm phương án dự phòng khi GitHub gặp sự cố."
   ],
   "publishedAt": "2026-12-03",
-  "sha256": "E4C8C9FA8680B2339693A19A6B41400EB1C452543C54098A612D4238C371CB77"
+  "sha256": "8E711A2508A9F0523A2E0E01631D46F3347EC2C46A64FCE83E06DE9FB64D7EDB"
 }

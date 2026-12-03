@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **7.1.1** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **7.1.2** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 7.1.1](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.1-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.2](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.2-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.1-Windows-x64.exe`
-- SHA-256: `E4C8C9FA8680B2339693A19A6B41400EB1C452543C54098A612D4238C371CB77`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.2-Windows-x64.exe`
+- SHA-256: `8E711A2508A9F0523A2E0E01631D46F3347EC2C46A64FCE83E06DE9FB64D7EDB`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.1.1-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.2-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -31,7 +31,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-7.1.1-Windows-x64.exe -Algorithm SHA256
 - Xóa watermark Gemini theo từng frame bằng engine Reverse Alpha/ONNX cục bộ; tự dùng FFmpeg dự phòng khi không nhận diện được logo.
 - Gửi tối đa ba ảnh tham chiếu cho từng video.
 - Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
-- Chiến dịch mới dùng thư mục `Tên chiến dịch_DD_MM`; mỗi task dùng thư mục con `Tên chiến dịch_DD_MM_số thứ tự`, từ 1 đến n.
+- Thư mục tổng chỉ dùng `Tên chiến dịch`; mỗi task dùng thư mục con `Tên chiến dịch_DD_MM_số thứ tự`, từ 1 đến n.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
 - Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
 - Xóa toàn bộ task trong hàng đợi bằng một thao tác; task đang chạy được dừng an toàn và video đã hoàn thành vẫn được giữ.
@@ -75,7 +75,7 @@ Mỗi tài khoản có một profile riêng. Không sao chép profile, cookie ho
 ### 4. Tạo video hàng loạt
 
 1. Mở tab **Tạo video hàng loạt**.
-2. Tạo hoặc mở một chiến dịch. Chiến dịch mới được lưu theo dạng `Tên chiến dịch_DD_MM`.
+2. Tạo hoặc mở một chiến dịch. Thư mục tổng của chiến dịch mới chỉ mang tên chiến dịch, không kèm ngày.
 3. Thêm từng dòng video với prompt, ảnh và cấu hình riêng.
 4. Áp dụng cài đặt mặc định cho nhiều dòng nếu cần.
 5. Bấm **Tạo video** để chạy ngay hoặc **Thêm vào hàng đợi**.
@@ -106,7 +106,7 @@ Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên đ
 ## Nơi lưu dữ liệu
 
 - Video mặc định: `Downloads\HT Vids Studio`.
-- Chiến dịch tạo từ phiên bản 7.1.1 có thư mục `Tên chiến dịch_DD_MM`; mỗi task nằm trong thư mục `Tên chiến dịch_DD_MM_số thứ tự` chứa `video.mp4`, `caption.txt` và ảnh tham chiếu. Chiến dịch cũ không bị tự động đổi tên.
+- Chiến dịch tạo từ phiên bản 7.1.2 có thư mục tổng `Tên chiến dịch`; mỗi task nằm trong thư mục `Tên chiến dịch_DD_MM_số thứ tự`. Video và caption cùng tên với thư mục task, ví dụ `Tên chiến dịch_DD_MM_số thứ tự.mp4` và `.txt`. Chiến dịch cũ không bị tự động đổi đường dẫn.
 - Profile đăng nhập, cấu hình và trạng thái ứng dụng được lưu cục bộ trên máy.
 - Bộ cài không chứa tài khoản, mật khẩu, cookie, ảnh hoặc video của máy phát triển.
 

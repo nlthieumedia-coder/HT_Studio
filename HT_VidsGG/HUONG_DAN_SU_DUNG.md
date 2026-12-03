@@ -117,7 +117,7 @@ Google Vids hiện hỗ trợ tạo trực tiếp tối đa 15 giây. Video 5–
 
 Tab **Tạo video hàng loạt** dùng để chuẩn bị nhiều video trên cùng một màn hình theo dạng bảng.
 
-1. Bấm **Tạo mới**, nhập tên chiến dịch và chọn thư mục gốc. Từ phiên bản 7.1.1, ứng dụng tạo thư mục theo dạng **`Tên chiến dịch_DD_MM`** (ví dụ `ChuaJesu_03_12`). Mỗi task nằm trong một thư mục con riêng theo dạng **`Tên chiến dịch_DD_MM_số thứ tự`**, đánh số từ 1 đến n (ví dụ `ChuaJesu_03_12_1`, `ChuaJesu_03_12_2`,...). Trong mỗi thư mục task có `video.mp4`, `caption.txt` và thư mục ảnh tham chiếu `images`.
+1. Bấm **Tạo mới**, nhập tên chiến dịch và chọn thư mục gốc. Từ phiên bản 7.1.2, thư mục tổng chỉ mang **tên chiến dịch**, không có ngày (ví dụ `Chua_Jesus`). Mỗi task nằm trong một thư mục con theo dạng **`Tên chiến dịch_DD_MM_số thứ tự`**, đánh số từ 1 đến n (ví dụ `Chua_Jesus_03_12_1`, `Chua_Jesus_03_12_2`,...). Video và caption mang đúng tên thư mục task, ví dụ `Chua_Jesus_03_12_1.mp4` và `Chua_Jesus_03_12_1.txt`; ảnh tham chiếu nằm trong thư mục `images`.
 2. Bấm **Thêm video** để tạo dòng mới. Mỗi dòng tương ứng với một video và có prompt, ảnh tham chiếu, tỷ lệ khung hình, độ phân giải, thời lượng cùng trạng thái riêng. Có thể chọn tối đa 3 ảnh JPG, PNG hoặc WEBP, mỗi ảnh không quá 10 MB. Khi thêm ảnh, ô này hiển thị **Đang thêm ảnh…** rồi cập nhật thumbnail mà không tải lại toàn bộ bảng.
 3. Có thể dán một prompt dài gồm nhiều đoạn hoặc nhiều dòng trực tiếp vào ô prompt. Toàn bộ nội dung vẫn nằm trong dòng hiện tại và không tự sinh task mới.
 4. Dùng phần **Cài đặt mặc định** để áp dụng nhanh tỷ lệ, độ phân giải, thời lượng, tùy chọn xóa watermark và thư mục xuất cho các video được chọn. Mục thời lượng có lựa chọn **Tùy chỉnh** để nhập số nguyên từ 5 đến 30 giây; từng dòng cũng có thể đặt một thời lượng tùy chỉnh riêng.
@@ -131,7 +131,7 @@ Trong lúc xử lý, cột **Trạng thái** của mỗi dòng cập nhật tr�
 
 Ảnh tham chiếu được sao chép vào đúng thư mục của dòng video trong chiến dịch. Khi thay ảnh, ứng dụng tự dọn ảnh và thumbnail cũ do ứng dụng quản lý; nếu quá trình nhập lỗi, các file chép dở cũng được xóa để không tích lũy dữ liệu rác.
 
-Mỗi chiến dịch nên dùng một tên dễ nhận biết. Quy tắc đặt tên mới chỉ áp dụng cho chiến dịch được tạo từ phiên bản 7.1.1; chiến dịch cũ giữ nguyên tên thư mục để không làm hỏng đường dẫn. Không tự ý di chuyển hoặc đổi tên các thư mục con khi chiến dịch đang chạy vì ứng dụng cần đúng đường dẫn để lưu ảnh và video.
+Mỗi chiến dịch nên dùng một tên dễ nhận biết. Quy tắc đặt tên thư mục tổng mới áp dụng cho chiến dịch được tạo từ phiên bản 7.1.2; chiến dịch cũ giữ nguyên đường dẫn để không làm hỏng dữ liệu. Task mới thêm vào chiến dịch cũ vẫn dùng mẫu `Tên chiến dịch_DD_MM_số thứ tự`. Không tự ý di chuyển hoặc đổi tên các thư mục con khi chiến dịch đang chạy.
 
 ---
 
