@@ -15,10 +15,11 @@ Tài liệu này được tích hợp trực tiếp vào nút **Hướng dẫn**
 6. [Quản Lý Hàng Đợi Đa Luồng (Queue Automation)](#6-quản-lý-hàng-đợi-đa-luồng-queue-automation)
 7. [Tự Động Xóa Watermark AI](#7-tự-động-xóa-watermark-ai)
 8. [Kho Video & Quản Lý File Đầu Ra](#8-kho-video--quản-lý-file-đầu-ra)
-9. [Nút Chuông Thông Báo & Xử Lý Nhanh Task Lỗi](#9-nút-chuông-thông-báo--xử-lý-nhanh-task-lỗi)
-10. [Câu Hỏi Thường Gặp & Xử Lý Sự Cố (FAQ)](#10-câu-hỏi-thường-gặp--xử-lý-sự-cố-faq)
-11. [Gửi Phiếu Hỗ Trợ Qua Telegram](#11-gửi-phiếu-hỗ-trợ-qua-telegram)
-12. [Kênh Kết Nối & Hỗ Trợ Kỹ Thuật Trực Tiếp](#12-kênh-kết-nối--hỗ-trợ-kỹ-thuật-trực-tiếp)
+9. [Ghép Video Chiến Dịch](#9-ghép-video-chiến-dịch)
+10. [Nút Chuông Thông Báo & Xử Lý Nhanh Task Lỗi](#10-nút-chuông-thông-báo--xử-lý-nhanh-task-lỗi)
+11. [Câu Hỏi Thường Gặp & Xử Lý Sự Cố (FAQ)](#11-câu-hỏi-thường-gặp--xử-lý-sự-cố-faq)
+12. [Gửi Phiếu Hỗ Trợ Qua Telegram](#12-gửi-phiếu-hỗ-trợ-qua-telegram)
+13. [Kênh Kết Nối & Hỗ Trợ Kỹ Thuật Trực Tiếp](#13-kênh-kết-nối--hỗ-trợ-kỹ-thuật-trực-tiếp)
 
 ---
 
@@ -172,7 +173,22 @@ Mỗi chiến dịch nên dùng một tên dễ nhận biết. Quy tắc đặt 
 
 ---
 
-## 9. NÚT CHUÔNG THÔNG BÁO & XỬ LÝ NHANH TASK LỖI
+## 9. GHÉP VIDEO CHIẾN DỊCH
+
+Tab **Ghép video** tạo một video dài từ toàn bộ MP4 đã hoàn thành trong một chiến dịch:
+
+1. Bấm **Mở chiến dịch** hoặc chọn một mục trong danh sách chiến dịch gần đây.
+2. Ứng dụng quét các thư mục task và sắp theo số thứ tự thực `1, 2, 3, ..., 10`; video số 10 không bị xếp trước video số 2.
+3. Kiểm tra số video sẵn sàng, tổng thời lượng và các dòng báo thiếu/lỗi.
+4. Nếu chiến dịch chưa đủ video, quay lại tạo video còn thiếu hoặc bật **Bỏ qua video thiếu** để chủ động ghép các đoạn hiện có.
+5. Nhập tên file đầu ra rồi bấm **Ghép video**. Có thể theo dõi phần trăm hoặc bấm **Dừng ghép**.
+6. Khi hoàn tất, bấm **Mở video** hoặc **Mở thư mục**. File được lưu ngay trong thư mục gốc của chiến dịch.
+
+Video khác kích thước hoặc FPS được chuẩn hóa theo tỷ lệ và độ phân giải mặc định của chiến dịch. Âm thanh gốc được giữ; đoạn không có âm thanh được chèn khoảng lặng để toàn bộ timeline không bị lệch.
+
+---
+
+## 10. NÚT CHUÔNG THÔNG BÁO & XỬ LÝ NHANH TASK LỖI
 
 Nút hình **Chiếc chuông 🔔** ở góc trên bên phải thanh tiêu đề tích hợp trung tâm thông báo thời gian thực:
 - **Chấm đỏ kèm số lượng**: Báo hiệu số lượng task gặp sự cố cần sửa (hoặc video đã tạo xong).
@@ -183,7 +199,7 @@ Nút hình **Chiếc chuông 🔔** ở góc trên bên phải thanh tiêu đề
 
 ---
 
-## 10. CÂU HỎI THƯỜNG GẶP & XỬ LÝ SỰ CỐ (FAQ)
+## 11. CÂU HỎI THƯỜNG GẶP & XỬ LÝ SỰ CỐ (FAQ)
 
 ### ❓ Google báo lỗi "Generating video failed" hoặc quota tạm thời đạt giới hạn?
 Google Vids áp dụng định mức quota theo giờ hoặc theo ngày cho từng tài khoản. Bạn chỉ cần bấm **Chạy lại (Retry)** sau 10 - 20 phút, hoặc thêm nhiều tài khoản Google vào tab Tài khoản để hệ thống tự động luân phiên.
@@ -219,7 +235,7 @@ Bạn hãy bấm **Hỗ trợ → Gửi phiếu cho Admin**, nhập tiêu đề 
 
 ---
 
-## 11. GỬI PHIẾU HỖ TRỢ QUA TELEGRAM
+## 12. GỬI PHIẾU HỖ TRỢ QUA TELEGRAM
 
 1. Bấm **Hỗ trợ** ở cuối sidebar rồi chọn **Gửi phiếu cho Admin**.
 2. Chọn loại lỗi và mức độ, nhập tiêu đề cùng mô tả chi tiết.
@@ -232,7 +248,7 @@ Nhật ký gửi đi không chứa mật khẩu, cookie, khóa 2FA, token, promp
 
 ---
 
-## 12. KÊNH KẾT NỐI & HỖ TRỢ KỸ THUẬT TRỰC TIẾP
+## 13. KÊNH KẾT NỐI & HỖ TRỢ KỸ THUẬT TRỰC TIẾP
 
 Khi cần giải đáp thắc mắc, yêu cầu nâng cấp tính năng hoặc hỗ trợ kỹ thuật, bạn có thể kết nối trực tiếp với tác giả qua hai kênh chính thức:
 
@@ -243,7 +259,7 @@ Khi cần giải đáp thắc mắc, yêu cầu nâng cấp tính năng hoặc h
 
 ---
 
-## 13. API
+## 14. API
 
 API cho phép Video Factory hoặc hệ thống khác gửi task vào cùng hàng đợi đang dùng trong HT Vids Studio và tải video MP4 hoàn chỉnh về.
 

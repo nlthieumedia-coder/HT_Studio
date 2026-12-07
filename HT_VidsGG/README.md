@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **7.1.3** dành cho **Windows 10/11 x64**.
+Phiên bản hiện tại: **7.1.4** dành cho **Windows 10/11 x64**.
 
-### [TẢI HT VIDS STUDIO 7.1.3](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.3-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.4](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.3-Windows-x64.exe`
-- SHA-256: `E770EBCF7C3E1858228AD8FAD3E8E9EB6349811CA8CA1BAE355D4AF46F772CFC`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe`
+- SHA-256: `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BCC967`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.1.3-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -34,6 +34,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-7.1.3-Windows-x64.exe -Algorithm SHA256
 - Thư mục tổng chỉ dùng `Tên chiến dịch`; mỗi task dùng thư mục con `Tên chiến dịch_DD_MM_số thứ tự`, từ 1 đến n.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
 - Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
+- Ghép toàn bộ video đã hoàn thành trong một chiến dịch theo đúng thứ tự số thành một file MP4 dài.
 - Xóa toàn bộ task trong hàng đợi bằng một thao tác; task đang chạy được dừng an toàn và video đã hoàn thành vẫn được giữ.
 - Dùng Gemini hoặc OpenAI để phân tích ảnh và viết caption, hashtag.
 - Tự kiểm tra, tải và cài đặt phiên bản mới từ GitHub ngay trong ứng dụng.
@@ -81,7 +82,16 @@ Mỗi tài khoản có một profile riêng. Không sao chép profile, cookie ho
 5. Bấm **Tạo video** để chạy ngay hoặc **Thêm vào hàng đợi**.
 6. Có thể dừng, hủy hoặc chạy lại riêng từng task. Mỗi task mới có thư mục `Tên chiến dịch_DD_MM_số thứ tự`, đánh số từ 1 đến n.
 
-### 5. Viết caption bằng AI
+### 5. Ghép video chiến dịch
+
+1. Mở tab **Ghép video** và chọn một chiến dịch.
+2. Kiểm tra danh sách đã được sắp theo thứ tự `1, 2, 3...` và các cảnh báo video thiếu.
+3. Nếu muốn tiếp tục khi thiếu một số đoạn, bật **Bỏ qua video thiếu**.
+4. Đặt tên file rồi bấm **Ghép video**. Kết quả được lưu trong thư mục gốc của chiến dịch.
+
+Ứng dụng tự chuẩn hóa kích thước và FPS theo cấu hình chiến dịch, giữ âm thanh gốc và chèn khoảng lặng cho đoạn không có audio.
+
+### 6. Viết caption bằng AI
 
 1. Mở phần cài đặt caption trong ứng dụng.
 2. Chọn Gemini hoặc OpenAI và nhập API key cá nhân.
