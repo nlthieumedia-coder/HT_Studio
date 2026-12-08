@@ -9,7 +9,7 @@
 
 | Sản phẩm | Phiên bản | Tải bộ cài | SHA-256 |
 | --- | ---: | --- | --- |
-| **HT Vids Studio** | 7.1.4 | [Tải `HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe) | `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BCC967` |
+| **HT Vids Studio** | 7.1.4 | [Tải `HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe) | `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BC967` |
 | **HT PageNew** | 1.0.3 | [Tải `HT-PageNew-Setup-1.0.3-Windows-x64.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_PageNew/release/HT-PageNew-Setup-1.0.3-Windows-x64.exe) | `E8C887E08BDDE1F2C8CBD84F2E097C20BDABEE2B708D89683849B679B24278BB` |
 | **HT Downloader** | 2.0.4 | [Tải `install.exe`](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_Downloader/Setup/install.exe) | `8CF382386183B7AD98B0DC478E5D379D6B213060BF02D6542B0331A60DD2278C` |
 

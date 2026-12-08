@@ -11,7 +11,7 @@ Phiên bản hiện tại: **7.1.4** dành cho **Windows 10/11 x64**.
 ### [TẢI HT VIDS STUDIO 7.1.4](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe)
 
 - Tên bộ cài: `HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe`
-- SHA-256: `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BCC967`
+- SHA-256: `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BC967`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
