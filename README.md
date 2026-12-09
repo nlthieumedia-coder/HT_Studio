@@ -83,6 +83,12 @@ Mỗi dự án có README và hướng dẫn riêng. Khi cần hỗ trợ, hãy 
 - Ảnh chụp màn hình hoặc file chẩn đoán nếu ứng dụng có tạo.
 - Không gửi mật khẩu, cookie, mã xác minh hai bước hoặc API key cá nhân.
 
+## Liên hệ
+
+- **Người sản xuất:** Nguyễn Lê Trung Hiếu
+- **Đơn vị phát triển:** HT Studio
+- **Điện thoại/Zalo:** 0357 642 647
+
 ## Bản quyền
 
 Các sản phẩm thương mại của HT Studio được bảo lưu mọi quyền. Không sao chép, bán lại, dịch ngược hoặc phân phối lại khi chưa có sự cho phép bằng văn bản của HT Studio.
