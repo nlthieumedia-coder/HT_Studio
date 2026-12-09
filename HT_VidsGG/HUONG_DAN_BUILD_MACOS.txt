@@ -1,0 +1,35 @@
+HT VIDS STUDIO - DONG GOI TREN MAY MAC
+======================================
+
+Ly do can buoc nay:
+DMG va cac binary Electron/FFmpeg dung cho macOS phai duoc tao tren chinh
+may Mac. Khong duoc dung node_modules hoac binary da cai tren Windows.
+
+1. Cai Node.js 24 LTS tu https://nodejs.org/ neu may chua co.
+2. Giai nen bo build vao mot thu muc tren may Mac.
+3. Mo Terminal tai thu muc vua giai nen.
+4. Chay:
+
+   bash BUILD_MACOS.command
+
+Script tu nhan biet:
+- Apple Silicon M1/M2/M3/M4/M5: tao ban arm64.
+- May Mac Intel: tao ban x64.
+
+Sau khi hoan tat, thu muc dist/mac-arm64 hoac dist/mac-x64 se co:
+- HT-Vids-Studio-7.1.4-macOS-<arch>.dmg
+- HT-Vids-Studio-7.1.4-macOS-<arch>.zip
+- SHA256SUMS.txt
+
+CAI DAT
+-------
+1. Mo file DMG.
+2. Keo HT Vids Studio vao Applications.
+3. Vi day la ban noi bo chua notarize, neu macOS chan lan dau:
+   System Settings > Privacy & Security > Open Anyway.
+4. Neu van bi chan, chay trong Terminal:
+
+   xattr -dr com.apple.quarantine "/Applications/HT Vids Studio.app"
+
+Sau khi mo ung dung, hay chay Kiem tra he thong, kich hoat ma ban quyen va
+dang nhap tai khoan Google lai. Khong sao chep profile Chrome tu Windows.

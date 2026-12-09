@@ -1,2 +1,4 @@
 dist/old/*.exe filter=lfs diff=lfs merge=lfs -text
 dist/latest/*.exe filter=lfs diff=lfs merge=lfs -text
+*.command text eol=lf
+*.sh text eol=lf

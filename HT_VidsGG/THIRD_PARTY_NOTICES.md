@@ -16,3 +16,11 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The software is provided "as is", without warranty of any kind, express or implied. The full upstream license is included in the packaged dependency at `node_modules/@pilio/gemini-watermark-remover/LICENSE`.
 
 The packaged ONNX Runtime assets retain their upstream `LICENSE`, `ThirdPartyNotices.txt`, and `README.md` files inside the Gemini Watermark Remover distribution.
+
+## FFmpeg
+
+- Package: `ffmpeg-static`
+- Source: https://ffmpeg.org/
+- License: GPL-3.0-or-later for the packaged build
+
+HT Vids Studio bundles an FFmpeg executable matching the target operating system and CPU architecture. The corresponding license and README files are included with the `ffmpeg-static` dependency. FFprobe is provided by `ffprobe-static`.

@@ -1,12 +1,12 @@
 # HT Vids Studio
 
-**HT Vids Studio** là ứng dụng Windows hỗ trợ quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Ứng dụng có thể tạo từng video hoặc xử lý hàng loạt theo chiến dịch, tự phân phối công việc, tải video và lưu kết quả về máy.
+**HT Vids Studio** là ứng dụng desktop hỗ trợ quản lý nhiều tài khoản Google và tự động hóa quy trình tạo video bằng Google Vids. Ứng dụng có thể tạo từng video hoặc xử lý hàng loạt theo chiến dịch, tự phân phối công việc, tải video và lưu kết quả về máy.
 
 > HT Vids Studio là sản phẩm độc lập của HT Studio, không phải sản phẩm chính thức và không được Google tài trợ hoặc xác nhận.
 
 ## Tải và cài đặt
 
-Phiên bản hiện tại: **7.1.4** dành cho **Windows 10/11 x64**.
+Phiên bản phát hành công khai hiện tại: **7.1.4** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
 
 ### [TẢI HT VIDS STUDIO 7.1.4](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe)
 
@@ -127,6 +127,8 @@ Bạn cũng có thể bấm **Kiểm tra phiên bản** ở cuối thanh bên đ
 - Kết nối Internet ổn định.
 - Tài khoản Google có quyền sử dụng Google Vids và tính năng AI tương ứng.
 - Dung lượng trống đủ cho dữ liệu tạm và video đầu ra.
+
+Với bản nội bộ macOS/Linux, xem [hướng dẫn đóng gói và kiểm thử](MACOS_LINUX_BUILD.md). Profile Chrome và dữ liệu mã hóa không được sao chép giữa các hệ điều hành.
 
 ## Xử lý sự cố nhanh
 
