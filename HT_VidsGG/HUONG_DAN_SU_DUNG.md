@@ -36,6 +36,7 @@ Thiết lập video hoàn chỉnh dài đến 30 giây với tối đa hai lư�
   - Kéo thả hoặc chọn tối đa 3 ảnh nhân vật/sản phẩm (JPG/PNG). Hệ thống sẽ tự gán nhãn: `@Image1`, `@Image2`, `@Image3`.
 - **Bước 3: Soạn kịch bản & Cấu hình video**
   - Chọn nhanh 5s, 10s, 15s, 20s, 30s hoặc nhập một số nguyên **tùy chỉnh từ 5 đến 30 giây**. Ứng dụng cấu hình đúng số giây này trên Google Vids.
+  - Có thể ghi thời lượng ngay trong prompt, ví dụ `12s | nội dung...`, `Thời lượng: 12 giây`, `Create a 12-second video` hoặc timeline `0–12s`. Ứng dụng tự nhận diện và đồng bộ cấu hình; nếu nhiều tổng thời lượng mâu thuẫn, ứng dụng yêu cầu sửa prompt.
   - Với video **5–15 giây**, chỉ cần nhập kịch bản vào ô Prompt ban đầu. Ứng dụng tự kéo thanh thời lượng của Google Vids đến đúng số giây đã chọn và tạo một video duy nhất.
   - Với video **16–25 giây**, nhập kịch bản nối cảnh vào Prompt Extend 1. Với video **26–30 giây**, nhập thêm phần kết vào Prompt Extend 2.
   - Chọn tỉ lệ khung hình: **9:16 (Dọc TikTok/Reels/Shorts)** hoặc **16:9 (Ngang YouTube)**.

@@ -1,13 +1,13 @@
 {
-  "latestVersion": "7.1.4",
+  "latestVersion": "7.1.5",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe",
   "releaseNotes": [
-    "Thêm tab Ghép video để nối toàn bộ video đã tạo trong một chiến dịch theo đúng thứ tự số.",
-    "Tự phát hiện video thiếu hoặc lỗi và cho phép chủ động bỏ qua trước khi ghép.",
-    "Tự chuẩn hóa kích thước, tỷ lệ và FPS; giữ âm thanh và chèn khoảng lặng cho đoạn không có audio.",
-    "Hiển thị tiến độ, hỗ trợ dừng ghép, ghi đè có xác nhận và mở nhanh video hoàn chỉnh."
+    "Mở rộng tự nhận diện thời lượng từ prompt bằng nhiều cách viết tiếng Việt và tiếng Anh.",
+    "Hỗ trợ nhãn Duration/Length/Runtime, tiền tố 12s, phút, timeline theo giây và mốc thời gian dạng đồng hồ.",
+    "Ưu tiên tổng thời lượng của video hoàn chỉnh, đọc cả Prompt Extend 2 và cảnh báo khi các giá trị mâu thuẫn.",
+    "Giảm nhận diện nhầm tuổi, năm, số cảnh, thông số kỹ thuật và câu mô tả hành động như 10 seconds later."
   ],
-  "publishedAt": "2026-12-07",
-  "sha256": "55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BC967"
+  "publishedAt": "2026-12-10",
+  "sha256": "D7665BB9D8947D043BBCD88B1A915B25EE5C0FC2429205B0DEA615B39E572550"
 }

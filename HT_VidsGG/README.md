@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản phát hành công khai hiện tại: **7.1.4** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
+Phiên bản phát hành công khai hiện tại: **7.1.5** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
 
-### [TẢI HT VIDS STUDIO 7.1.4](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.5](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe`
-- SHA-256: `55010F835A948AA7C6D1DD62B0153A3EE4ADDA6DE90E5863B902FBF2D31BC967`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe`
+- SHA-256: `D7665BB9D8947D043BBCD88B1A915B25EE5C0FC2429205B0DEA615B39E572550`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -28,6 +28,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-7.1.4-Windows-x64.exe -Algorithm SHA256
 - Kiểm tra gói Google AI và khả năng tạo video của từng tài khoản.
 - Tạo video dọc `9:16` hoặc ngang `16:9`, độ phân giải 720p hoặc 1080p.
 - Hỗ trợ thời lượng từ **5 đến 30 giây** với tối đa hai lượt Extend.
+- Tự nhận diện thời lượng trong prompt từ nhiều cách viết Việt/Anh, nhãn `Duration`, tiền tố như `12s |`, timeline và mốc thời gian dạng đồng hồ.
 - Xóa watermark Gemini theo từng frame bằng engine Reverse Alpha/ONNX cục bộ; tự dùng FFmpeg dự phòng khi không nhận diện được logo.
 - Gửi tối đa ba ảnh tham chiếu cho từng video.
 - Tạo video hàng loạt theo chiến dịch và hàng đợi FIFO.
