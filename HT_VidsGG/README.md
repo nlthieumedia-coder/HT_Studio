@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Bộ cài **7.1.6** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
+Bộ cài **7.1.7** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
 
-### [TẢI HT VIDS STUDIO 7.1.6](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.7](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.7-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe`
-- SHA-256: `514E6BA732FCC6B7BD35ED7E52A3A1559390303C83D9DA98C835D1CAA0B4BA10`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.7-Windows-x64.exe`
+- SHA-256: `5B10699624204176481A0BDC57465D1E444789E70BC902F5289E282D1DB631F9`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.7-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính

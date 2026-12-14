@@ -324,6 +324,8 @@ curl -X POST -H "Authorization: Bearer $TOKEN" \
 
 Có thể gửi tối đa 3 ảnh JPG/PNG/WEBP, mỗi ảnh tối đa 10 MB. Thứ tự file `images` tương ứng `@Image1`, `@Image2`, `@Image3`. Thêm `account=acc_...` để khóa vào một tài khoản, hoặc bỏ trống để app tự phân phối. Thêm `callback_url=https://...` nếu muốn nhận webhook.
 
+Từ bản 7.1.7, HT Vids Studio xác nhận từng ảnh trong Google Vids rồi mới nhập prompt. Ứng dụng kiểm tra lại nội dung prompt trước khi bấm **Tạo**.
+
 ### Xem một task
 
 ```bash
