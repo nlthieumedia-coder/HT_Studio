@@ -297,17 +297,27 @@ curl -H "Authorization: Bearer $TOKEN" "$BASE/accounts"
 
 ### Tạo task
 
-`client_ref` là bắt buộc và duy nhất theo phía gửi. Gửi lại cùng `client_ref` sẽ trả task cũ, không tạo task trùng.
+`prompt` và `client_ref` là bắt buộc. Khi gửi lại do lỗi mạng hoặc hết thời gian chờ, giữ nguyên `client_ref` của yêu cầu ban đầu. API trả cùng `task_id` và trạng thái hiện tại của task. Dùng `client_ref` mới cho mỗi video mới.
+
+Với yêu cầu chỉ có văn bản, gửi `Content-Type: application/json`.
+
+```bash
+curl -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
+  --data-binary '{"prompt":"Cảnh mở đầu của video","extend_prompt_1":"Cảnh nối tiếp","duration":20,"client_ref":"factory-001"}' \
+  "$BASE/tasks"
+```
+
+Khi gửi kèm ảnh, dùng `multipart/form-data`. `--form-string` giữ nguyên văn bản, kể cả prompt bắt đầu bằng `@Image1`.
 
 ```bash
 curl -X POST -H "Authorization: Bearer $TOKEN" \
-  -F 'prompt=Cảnh mở đầu của video' \
-  -F 'extend_prompt_1=Cảnh nối tiếp' \
+  --form-string 'prompt=@Image1 xuất hiện trong cảnh mở đầu' \
+  --form-string 'extend_prompt_1=Cảnh nối tiếp' \
   -F 'duration=20' \
   -F 'aspect=9:16' \
   -F 'resolution=720p' \
   -F 'remove_watermark=true' \
-  -F 'client_ref=factory-001' \
+  -F 'client_ref=factory-002' \
   -F 'images=@a.jpg' \
   "$BASE/tasks"
 ```
@@ -350,10 +360,13 @@ curl -X POST -H "Authorization: Bearer $TOKEN" \
 
 ```bash
 curl -X POST -H "Authorization: Bearer $TOKEN" \
+  -H 'Idempotency-Key: factory-001:retry-1' \
   "$BASE/tasks/$TASK_ID/retry"
 ```
 
-Task chạy lại được đưa xuống cuối hàng đợi.
+Task chạy lại được đưa xuống cuối hàng đợi. Khi gửi lại cùng một lệnh `/retry` vì lỗi mạng, giữ nguyên `Idempotency-Key` để API trả trạng thái hiện tại, kể cả khi lượt chạy đã kết thúc. Dùng khóa mới khi chủ động yêu cầu một lượt khác. Gọi `/retry` khi task đang chờ hoặc đang chạy sẽ trả trạng thái hiện tại.
+
+Mỗi lượt chạy có tối đa một lần tự thử thêm nếu lỗi xảy ra trước khi bấm Tạo và còn tài khoản phù hợp. Lỗi nhập prompt hoặc lỗi sau khi đã bấm Tạo chuyển task sang `failed`. Task API đã hủy vẫn giữ `client_ref`, để Video Factory gửi lại cùng mã sẽ nhận trạng thái `canceled`.
 
 ### Callback
 

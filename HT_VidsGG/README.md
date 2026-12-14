@@ -6,19 +6,19 @@
 
 ## Tải và cài đặt
 
-Phiên bản phát hành công khai hiện tại: **7.1.5** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
+Bộ cài **7.1.6** dành cho **Windows 10/11 x64**. Mã nguồn nội bộ cũng hỗ trợ đóng gói macOS arm64/x64 và Ubuntu Linux x64.
 
-### [TẢI HT VIDS STUDIO 7.1.5](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe)
+### [TẢI HT VIDS STUDIO 7.1.6](https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe)
 
-- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe`
-- SHA-256: `D7665BB9D8947D043BBCD88B1A915B25EE5C0FC2429205B0DEA615B39E572550`
+- Tên bộ cài: `HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe`
+- SHA-256: `514E6BA732FCC6B7BD35ED7E52A3A1559390303C83D9DA98C835D1CAA0B4BA10`
 
 Chạy bộ cài, chọn thư mục cài đặt rồi mở **HT Vids Studio** từ Desktop hoặc menu Start. Vì ứng dụng chưa có chứng thư Code Signing, Windows SmartScreen có thể hiển thị cảnh báo. Chỉ tiếp tục khi file được tải từ repository chính thức này và có SHA-256 trùng khớp.
 
 Kiểm tra SHA-256 bằng PowerShell:
 
 ```powershell
-Get-FileHash .\HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe -Algorithm SHA256
 ```
 
 ## Chức năng chính
@@ -35,6 +35,7 @@ Get-FileHash .\HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe -Algorithm SHA256
 - Thư mục tổng chỉ dùng `Tên chiến dịch`; mỗi task dùng thư mục con `Tên chiến dịch_DD_MM_số thứ tự`, từ 1 đến n.
 - Tự phân phối task cho các tài khoản phù hợp và đang sẵn sàng.
 - Theo dõi tiến độ, chạy lại task lỗi và tải video MP4 về máy.
+- Nhận prompt và ảnh từ Video Factory qua API. Xem [hướng dẫn tích hợp](HUONG_DAN_SU_DUNG.md#14-api).
 - Ghép toàn bộ video đã hoàn thành trong một chiến dịch theo đúng thứ tự số thành một file MP4 dài.
 - Xóa toàn bộ task trong hàng đợi bằng một thao tác; task đang chạy được dừng an toàn và video đã hoàn thành vẫn được giữ.
 - Dùng Gemini hoặc OpenAI để phân tích ảnh và viết caption, hashtag.

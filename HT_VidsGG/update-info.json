@@ -1,13 +1,13 @@
 {
-  "latestVersion": "7.1.5",
+  "latestVersion": "7.1.6",
   "minimumSupportedVersion": "6.0.5",
-  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.5-Windows-x64.exe",
+  "downloadUrl": "https://media.githubusercontent.com/media/nlthieumedia-coder/HT_Studio/main/HT_VidsGG/dist/latest/HT-Vids-Studio-Setup-7.1.6-Windows-x64.exe",
   "releaseNotes": [
-    "Mở rộng tự nhận diện thời lượng từ prompt bằng nhiều cách viết tiếng Việt và tiếng Anh.",
-    "Hỗ trợ nhãn Duration/Length/Runtime, tiền tố 12s, phút, timeline theo giây và mốc thời gian dạng đồng hồ.",
-    "Ưu tiên tổng thời lượng của video hoàn chỉnh, đọc cả Prompt Extend 2 và cảnh báo khi các giá trị mâu thuẫn.",
-    "Giảm nhận diện nhầm tuổi, năm, số cảnh, thông số kỹ thuật và câu mô tả hành động như 10 seconds later."
+    "Nhận prompt từ Video Factory qua JSON hoặc multipart kèm ảnh và xác nhận nội dung trước khi tạo video hoặc Extend.",
+    "Gửi lại cùng client_ref trả về cùng task, kể cả khi task đã bị hủy. Lệnh retry hỗ trợ Idempotency-Key để chống gửi trùng.",
+    "Giới hạn thử lại trước khi gửi lệnh tạo video và dừng tự chạy lại khi Google Vids có thể đã nhận lệnh.",
+    "Giảm lỗi ghi trạng thái tạm thời trên Windows và tránh gửi callback đồng thời cho cùng một task."
   ],
-  "publishedAt": "2026-12-10",
-  "sha256": "D7665BB9D8947D043BBCD88B1A915B25EE5C0FC2429205B0DEA615B39E572550"
+  "publishedAt": "2026-12-14",
+  "sha256": "514E6BA732FCC6B7BD35ED7E52A3A1559390303C83D9DA98C835D1CAA0B4BA10"
 }
